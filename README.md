@@ -1,28 +1,35 @@
 # Poetic Reflections
 
-Source files for poeticreflections.ca: poetry, essays and reflections.
+Source files for poeticreflections.ca: poetry, reflections and art.
 
 ## What's in here
 
-| File / folder      | What it is                                             |
-|--------------------|--------------------------------------------------------|
-| `index.html`       | The main page: hero, selected poems, essays, art, contact |
-| `blog/index.html`  | The "All poems" page                                   |
-| `style.css`        | All colors, fonts and layout (one file for every page) |
-| `poems.js`         | Indents wrapped poem lines on phones (no need to edit) |
-| `images/`          | Put artwork images here                                |
+| File               | What it is                                                  |
+|--------------------|-------------------------------------------------------------|
+| `index.html`       | Home page: intro, links to the three sections, contact form |
+| `poems.html`       | All poems                                                   |
+| `reflections.html` | All reflections                                             |
+| `art.html`         | The art quote and gallery                                   |
+| `style.css`        | All colors, fonts and layout (one file for every page)      |
+| `poems.js`         | Indents wrapped poem lines on phones (no need to edit)      |
 
 ## Common edits
 
-**Add a poem:** in `blog/index.html` (and `index.html` if you want it featured),
-copy a whole `<article class="poem">...</article>` block and change the title,
-lines and "Of..." tag. Type line breaks normally; they display exactly as typed.
+**Add a poem:** in `poems.html`, copy a whole `<article class="poem">...</article>`
+block, give it a new `id`, and change the title, lines and "Of..." tag. Type line
+breaks normally; they display exactly as typed. Then add a line for it in the
+contents list at the top of the page.
 
-**Add an essay:** in `index.html`, fill in the `[brackets]` in the Essays section,
-or copy a `<li>...</li>` block to add another.
+**Add a reflection:** in `reflections.html`, fill in the `[brackets]`, or copy an
+`<article>` block (and a matching `<li>` in the list at the top) to add another.
 
-**Show artwork:** upload images to `images/`, then follow the note in the
-Art section of `index.html` to switch on the gallery.
+**Add artwork:**
+1. On GitHub, click **Add file → Create new file**, type `images/notes.md`,
+   write anything in the box, and commit. This creates the `images` folder.
+2. Open the `images` folder, click **Add file → Upload files**, and upload your pictures.
+3. In `art.html`, follow the note above the gallery to swap a placeholder for your image.
+
+Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 
 **Change colors or fonts:** edit the variables at the top of `style.css`.
 

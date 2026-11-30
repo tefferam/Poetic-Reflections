@@ -262,3 +262,59 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* Poem lines (set up by poems.js): wrapped lines get a hanging indent */
 .stanza.lined { white-space: normal; }
 .stanza .line { display: block; padding-left: 1.4em; text-indent: -1.4em; }
+
+/* ---------- Home: the three doors ---------- */
+
+.doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: 1rem;
+}
+.door {
+  display: block;
+  border: 1px solid var(--rule);
+  padding: 2rem 1.5rem;
+  color: var(--ink);
+  transition: border-color 0.2s, background 0.2s;
+}
+.door:hover { border-color: var(--ink); background: var(--paper-deep); text-decoration: none; }
+.door h2 { font-size: 1.8rem; font-weight: 400; margin: 0 0 0.5rem; }
+.door p { font-style: italic; color: var(--muted); margin: 0 0 1.5rem; }
+.door span {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* ---------- Reflections page ---------- */
+
+.reflection { padding-top: 3rem; margin-bottom: 2rem; }
+.reflection time {
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.reflection h2 { font-size: 2rem; font-weight: 400; margin: 0.3rem 0 1.2rem; }
+.reflection p { font-size: 1.15rem; margin: 0 0 1.2rem; }
+
+/* ---------- Art page ---------- */
+
+.page-art { padding: 0 0 5rem; }
+.page-art .page-head { padding-bottom: 1.5rem; }
+.art-placeholder {
+  aspect-ratio: 4 / 5;
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--rule);
+  background: var(--paper-deep);
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.gallery { margin-top: 0; }
