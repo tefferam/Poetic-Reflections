@@ -586,3 +586,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .site-nav { justify-content: center; gap: 0.3rem 0.95rem; }
   .site-nav a { font-size: 0.62rem; letter-spacing: 0.08em; }
 }
+.about-text .signature {
+  text-align: right;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--accent);
+  margin-top: 0.5rem;
+}
