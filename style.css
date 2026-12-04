@@ -567,3 +567,22 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .pr-side { display: none; }      /* phones: swipe, or use the links under the poem */
   .pr-page { padding-top: 2.5rem; }
 }
+
+/* ---------- About page ---------- */
+
+.about-text { padding-bottom: 1rem; }
+.about-text p { font-size: 1.2rem; line-height: 1.8; margin: 0 0 1.5rem; }
+.about-text p:first-child::first-letter {
+  float: left;
+  font-size: 3.6rem;
+  line-height: 0.9;
+  padding: 0.35rem 0.5rem 0 0;
+  color: var(--accent);
+}
+.about-buttons { margin: 2rem 0 5rem; }
+
+/* Menu on phones: keep all items centred and on one line where possible */
+@media (max-width: 560px) {
+  .site-nav { justify-content: center; gap: 0.3rem 0.95rem; }
+  .site-nav a { font-size: 0.62rem; letter-spacing: 0.08em; }
+}
