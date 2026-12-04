@@ -290,16 +290,23 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Reflections page ---------- */
 
-.reflection { padding-top: 3rem; margin-bottom: 2rem; }
-.reflection time {
-  font-family: var(--sans);
-  font-size: 0.68rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--muted);
+.section-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem 1.2rem;
+  margin: 0 0 3rem;
+  font-style: italic;
+  font-size: 1.05rem;
 }
-.reflection h2 { font-size: 2rem; font-weight: 400; margin: 0.3rem 0 1.2rem; }
-.reflection p { font-size: 1.15rem; margin: 0 0 1.2rem; }
+.reflection-section { padding-top: 2rem; }
+.reflection {
+  border-left: 2px solid var(--rule);
+  padding: 0.2rem 0 0.2rem 1.4rem;
+  margin: 0 0 2.2rem;
+}
+.reflection h3 { font-size: 1.45rem; font-weight: 400; font-style: italic; margin: 0 0 0.4rem; }
+.reflection p { font-size: 1.15rem; margin: 0; }
 
 /* ---------- Art page ---------- */
 
@@ -416,3 +423,42 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
   .gallery { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
 }
+
+
+/* ---------- Section headings (poems & reflections) ---------- */
+
+.section-title {
+  font-size: 2.3rem;
+  font-weight: 400;
+  font-style: italic;
+  text-align: center;
+  color: var(--accent);
+  margin: 0 0 3rem;
+  padding-top: 1rem;
+}
+.section-title::after {
+  content: "· · ·";
+  display: block;
+  font-style: normal;
+  font-size: 1rem;
+  letter-spacing: 0.6em;
+  color: var(--muted);
+  margin-top: 0.6rem;
+}
+.poem-section { padding: 3rem 0 2rem; border-top: 1px solid var(--rule); }
+.to-top { text-align: center; font-family: var(--sans); font-size: 0.75rem; margin: 0 0 2rem; }
+
+/* ---------- Poems contents ---------- */
+
+.contents {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 2rem 2.5rem;
+  margin: 1rem 0 4rem;
+}
+.contents h2 { font-size: 1.25rem; font-weight: 400; font-style: italic; margin: 0 0 0.5rem; }
+.contents h2 a { color: var(--accent); }
+.contents ul { list-style: none; padding: 0; margin: 0; }
+.contents li { font-size: 1rem; line-height: 1.45; margin: 0.15rem 0; }
+.contents li a { color: var(--ink); }
+.contents li a:hover { color: var(--accent); }

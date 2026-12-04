@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Poems — Poetic Reflections</title>
-  <meta name="description" content="Original poems by Poetic Reflections.">
+  <meta name="description" content="Original poems by Poetic Reflections, in nine sections.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -24,57 +24,583 @@
     </div>
   </header>
 
-  <main class="wrap">
+    <main class="wrap">
     <div class="page-head">
       <h1>Poems</h1>
       <p>Original works, mostly finished...</p>
     </div>
 
-    <!-- CONTENTS: add a line for each new poem. The #name must match the poem's id below. -->
-    <ul class="toc">
-        <li><a href="#good-and-evil">Good and Evil</a></li>
-        <li><a href="#pop-art">Pop Art</a></li>
-        <li><a href="#in-the-beginning">In the beginning</a></li>
-    </ul>
+    <!-- CONTENTS: one block per section. When you add a poem, add a line here too.
+         The href="#..." must match the poem's id further down. -->
+    <nav class="contents" aria-label="Contents">
+      <div class="contents-section">
+        <h2><a href="#nature">Of nature…</a></h2>
+        <ul>
+          <li><a href="#a-radiating-warmth">A radiating warmth</a></li>
+          <li><a href="#death-of-a-star">Death of a star</a></li>
+          <li><a href="#utopia">Utopia</a></li>
+          <li><a href="#rainbow">Rainbow</a></li>
+          <li><a href="#symbiosis">Symbiosis</a></li>
+          <li><a href="#heartbeats">Heartbeats</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#emotions">Of emotions…</a></h2>
+        <ul>
+          <li><a href="#unrelenting-and-delicate">Unrelenting and delicate</a></li>
+          <li><a href="#uneasy">Uneasy</a></li>
+          <li><a href="#denial">Denial</a></li>
+          <li><a href="#a-ladder-to-nowhere">A ladder to nowhere</a></li>
+          <li><a href="#a-choice">A choice</a></li>
+          <li><a href="#a-wise-choice">A wise choice</a></li>
+          <li><a href="#a-boiling-point">A boiling point</a></li>
+          <li><a href="#self-sabotage">Self-sabotage</a></li>
+          <li><a href="#egg-shells">Egg shells</a></li>
+          <li><a href="#enough">Enough</a></li>
+          <li><a href="#sad-and-happy">Sad and happy</a></li>
+          <li><a href="#new-horizons">New Horizons</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#the-heart">Of the heart…</a></h2>
+        <ul>
+          <li><a href="#breaking-down">Breaking down</a></li>
+          <li><a href="#seconds-together-oceans-apart">Seconds together, oceans apart</a></li>
+          <li><a href="#a-dance">A dance</a></li>
+          <li><a href="#lust">Lust</a></li>
+          <li><a href="#soulmate">Soulmate</a></li>
+          <li><a href="#in-the-beginning">In the beginning</a></li>
+          <li><a href="#puzzle-pieces">Puzzle pieces</a></li>
+          <li><a href="#sweet-love-of-mine">Sweet Love of Mine</a></li>
+          <li><a href="#loving-me">Loving me</a></li>
+          <li><a href="#the-final-act">The final act</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#morality">Of morality…</a></h2>
+        <ul>
+          <li><a href="#imagined-battle">Imagined battle</a></li>
+          <li><a href="#foot-soldier">Foot Soldier</a></li>
+          <li><a href="#good-and-evil">Good and Evil</a></li>
+          <li><a href="#inner-conflict">Inner Conflict</a></li>
+          <li><a href="#misconception">Misconception</a></li>
+          <li><a href="#propaganda">Propaganda</a></li>
+          <li><a href="#bystander">Bystander</a></li>
+          <li><a href="#who-is-to-say">Who is to say?</a></li>
+          <li><a href="#cognitive-dissonance">Cognitive Dissonance</a></li>
+          <li><a href="#rules-for-thee">Rules for thee</a></li>
+          <li><a href="#imperfect">Imperfect</a></li>
+          <li><a href="#king-for-a-day">King for a day</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#humanity">Of humanity…</a></h2>
+        <ul>
+          <li><a href="#a-lost-cause">A lost cause</a></li>
+          <li><a href="#playing-chicken">Playing chicken</a></li>
+          <li><a href="#a-party-of-five">A party of five</a></li>
+          <li><a href="#lead-or-follow">Lead or follow</a></li>
+          <li><a href="#a-tunnel-with-no-light">A Tunnel with no Light</a></li>
+          <li><a href="#pop-art">Pop Art</a></li>
+          <li><a href="#independent">Independent</a></li>
+          <li><a href="#two-faced">Two faced</a></li>
+          <li><a href="#fantasy">Fantasy</a></li>
+          <li><a href="#sudden-awakening">Sudden awakening</a></li>
+          <li><a href="#addicted">Addicted</a></li>
+          <li><a href="#a-quiet-peace">A quiet peace</a></li>
+          <li><a href="#a-song-of-hope">A song of hope</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#destiny-and-fate">Of destiny and fate…</a></h2>
+        <ul>
+          <li><a href="#regression">Regression</a></li>
+          <li><a href="#giving-up">Giving up</a></li>
+          <li><a href="#falling-into-pattern">Falling into pattern</a></li>
+          <li><a href="#right-place-wrong-time">Right place, wrong time</a></li>
+          <li><a href="#the-road-not-travelled">The road not travelled</a></li>
+          <li><a href="#life">Life</a></li>
+          <li><a href="#fate">Fate</a></li>
+          <li><a href="#desert-sand">Desert sand</a></li>
+          <li><a href="#mirage">Mirage</a></li>
+          <li><a href="#blind-confidence">Blind confidence</a></li>
+          <li><a href="#wardrobe">Wardrobe</a></li>
+          <li><a href="#charisma-and-nerve">Charisma and nerve</a></li>
+          <li><a href="#overflowing-cup">Overflowing cup</a></li>
+          <li><a href="#a-short-unpleasant-ride">A short unpleasant ride</a></li>
+          <li><a href="#automatic-machinery">Automatic machinery</a></li>
+          <li><a href="#going-with-the-current">Going with the current</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#introspection">Of introspection…</a></h2>
+        <ul>
+          <li><a href="#falling-into-myself">Falling into myself</a></li>
+          <li><a href="#dust-and-light">Dust and light</a></li>
+          <li><a href="#here-and-gone">Here and gone</a></li>
+          <li><a href="#here-nor-there">Here nor there</a></li>
+          <li><a href="#a-fork-on-the-path">A fork on the path</a></li>
+          <li><a href="#gone-but-not-forgotten">Gone but not forgotten</a></li>
+          <li><a href="#orchestra">Orchestra</a></li>
+          <li><a href="#in-a-hurry">In a hurry</a></li>
+          <li><a href="#where-has-the-time-gone">Where has the time gone?</a></li>
+          <li><a href="#dream">Dream</a></li>
+          <li><a href="#meditation">Meditation</a></li>
+          <li><a href="#candle">Candle</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#revolution">Of revolution…</a></h2>
+        <ul>
+          <li><a href="#searching">Searching</a></li>
+          <li><a href="#revolution">Revolution</a></li>
+          <li><a href="#fight-not-flight">Fight not flight</a></li>
+          <li><a href="#diving-in">Diving in</a></li>
+          <li><a href="#the-hive">The Hive</a></li>
+          <li><a href="#letting-it-be">Letting it be</a></li>
+          <li><a href="#phoenix">Phoenix</a></li>
+          <li><a href="#dance">Dance</a></li>
+        </ul>
+      </div>
+      <div class="contents-section">
+        <h2><a href="#the-collective-unconsciousness">Of the collective unconsciousness…</a></h2>
+        <ul>
+          <li><a href="#earthquake">Earthquake</a></li>
+          <li><a href="#refreshing-insights">Refreshing insights</a></li>
+          <li><a href="#survival">Survival</a></li>
+          <li><a href="#enigma">Enigma</a></li>
+          <li><a href="#daydreaming">Daydreaming</a></li>
+          <li><a href="#brighter-nights">Brighter nights</a></li>
+          <li><a href="#rebirth">Rebirth</a></li>
+          <li><a href="#hunter-instinct">Hunter Instinct</a></li>
+          <li><a href="#the-forest-that-calls">The forest that calls</a></li>
+          <li><a href="#synchrony">Synchrony</a></li>
+        </ul>
+      </div>
+    </nav>
 
-    <p class="divider">· · ·</p>
-
-    <!-- POEMS: to add one, copy a whole <article>...</article> block.
-         - Give it a unique id (lowercase, dashes), e.g. id="my-new-poem"
+    <!-- POEMS, by section.
+         To add a poem: copy a whole <article class="poem">...</article> block into
+         the right section and give it a new id (lowercase, dashes, e.g. id="my-new-poem").
          - Each stanza is a <p class="stanza">. Type line breaks normally.
-         - The "tag" line is the "Of ..." label under the poem. -->
-    <section class="section">
-      <article class="poem" id="good-and-evil">
-        <h3>Good and Evil</h3>
-        <p class="stanza">What is morality if the scale is subjective?
-Each action retrofitted to align with narrative
-Who is making all the rules with fatal consequence?
-Each laid out in order of arbitrary sequence
-Good by any other name does not infer goodness
-Susceptible to molding, a compromised pureness
-What then does evil mean in an uncertain life?
-Each meaning conflated to associate with strife
-Who gets to be the judge determining the price?
-Unequal punishments and immoral sacrifice
-Which sentence is too short? Which timing will suffice?
-Self-serving endeavours hidden in selfless guise
-Inherently flawed design, dichotomizing truth
-Undermining wisdom - it’s a clever deadly ruse!</p>
-        <p class="tag">Of Morality</p>
+         - Spaces at the start of a line are kept, so indented/shaped poems stay shaped. -->
+
+    <!-- ===================== OF NATURE… ===================== -->
+    <section class="poem-section" id="nature">
+      <h2 class="section-title">Of nature…</h2>
+
+      <article class="poem" id="a-radiating-warmth">
+        <h3>A radiating warmth</h3>
+        <p class="stanza">A blue horizon stretched, extending sea to sky
+Waves cascaded, rolling, gaining strength from the wind
+Marvellous synergy, an effervescent beauty
+Adding colour to sound, making a sight profound
+Scarcely a cloud present on a day enchanted
+A muted heat lingers, warmth penetrates within
+Inner light shines through from a beloved star so bright
+Overwhelming gratitude, soulful and everlasting
+Bounces inside matter animated with wonder
+Tears and smiles interchange, elation exuding
+Natural convergence, transcendence of being</p>
       </article>
-      <article class="poem" id="pop-art">
-        <h3>Pop Art</h3>
-        <p class="stanza">Judgement disguised as wit, knowledge flawed at the root
-Incomplete conclusions drawn on a blank canvas
-Brushstrokes of ignorance haphazardly scattered
-A painting without depth, lacking in dimension
-Revered as a marvel, admired by masses
-Abstraction of colour, an amalgamation
-It preaches unity with divisive inaction
-Furthering misconceptions, the subtle diversion
-It knows not what it does – a poisonous subversion</p>
-        <p class="tag">Of Humanity</p>
+
+      <article class="poem" id="death-of-a-star">
+        <h3>Death of a star</h3>
+        <p class="stanza">A winter night of beauty, a sky adorned with stars
+Ancestral light shines on lovers and quarrelling foes
+Creation from eons past will soon cease to exist
+Reality sets in, the brightest days are gone
+Acyclical journey which began with a destined path
+In an instant transforms to represent what’s gone
+A momentous expansion symbolizing an end
+Separated in space as both fates occur at once
+In darkness the star fades, goodbyes can’t do justice
+Its disappearance silent, just as its inception
+Messages sent delayed are soon to be received
+A departing twinkle, lost and found through time</p>
       </article>
+
+      <article class="poem" id="utopia">
+        <h3>Utopia</h3>
+        <p class="stanza">A world built to thrive in, enough space for all
+Flora and fauna alike sharing in the resource
+Elegant branches dressed in vibrant green moss
+Refreshing crisp air fills eager, awaiting lungs
+A sense of calm rooted behind all intention
+Gratitude and peace symbiotically weaved in
+Seasons changing slowly, every moment matters
+Organic scenes unfold, in judicious harmony
+Triumphant, knowing sighs as day turns into night
+A sky littered with stars complementing the moon
+Brilliance surpassing that of any mine can produce</p>
+      </article>
+
+      <article class="poem" id="rainbow">
+        <h3>Rainbow</h3>
+        <p class="stanza">Roses of red so elegantly shrewd,
+Orchards glisten in the orange sun light
+Yesterday, a memory of fading yellow stars
+Gone is the youth of the budding green grass
+Beneath the blue hue of a night about to start,
+Into the darkness with an indigo twist…
+Visions of violets appear - a vivid dream at last</p>
+      </article>
+
+      <article class="poem" id="symbiosis">
+        <h3>Symbiosis</h3>
+        <p class="stanza">Three highways intersect of immaculate design
+ First is empiric, beyond well-reasoned doubt
+  An existence certain - thought to be objective
+   Protective in nature, equipped with a weapon
+   Sentinel of the earth monitoring the skies
+     Misfiring at times in pursuit of relief
+     Second aims to preserve, responding to life
+      An interconnected web of vines expertly attuned
+      Sharp electric impulse traveling through space
+       Reaching unknown depths to transmit a message
+       Unparalleled speed paired with accuracy,
+       A sporadic fracture interrupting the flow
+       Third is awareness, unknowing and naive
+       With power of foresight and historical insight
+       Self-evaluating, through clouded vision
+       Limited precision within objective choice
+      Encoded to connect, ensuring survival
+      Driven to evolve and acquire knowledge
+     Diametric difference unites the lonely roads
+    All three come together, a mural completed
+   An efficient system sensitive to mutation
+  Complimenting views are uniquely exchanged
+ Knowledge is compounded, an additive effect
+Siloed existences become inextricably linked</p>
+      </article>
+
+      <article class="poem" id="heartbeats">
+        <h3>Heartbeats</h3>
+        <p class="stanza">A continual hum of a self-beating drum
+Essential melody of animated life
+Unconditionally undiscerning accents
+Methodically interspersed with silent overtures
+Strength wavering at times, for it is fallible
+Fatality at stake, costly mistakes are rare
+A note to animate, another to sustain
+Finite composition of mortal symphony
+Self-directed ensemble, nary a conductor
+Ancient notes come to life with each inhalation
+A sonata at times, pacifying and tranquil
+In sync with another, orchestras united
+At times melancholy, a sorrowful harmony
+Ebbing down a river, flowing up a ravine
+Moments of salience noted with euphony
+Each leaves a lasting mark, outlining history</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF EMOTIONS… ===================== -->
+    <section class="poem-section" id="emotions">
+      <h2 class="section-title">Of emotions…</h2>
+
+      <article class="poem" id="unrelenting-and-delicate">
+        <h3>Unrelenting and delicate</h3>
+        <p class="stanza">Standing, swaying, reaching yet not seeking
+The wind gushes past…
+A hurry beyond explanation
+The stillness ever present in the river of chaos
+Ordered disorder, beautiful and divine
+Forging through with a purpose, an origin ancient
+So delicate a sound which excites the soul
+It reaches a distant, unchartered depth
+How joyous and dreadful, the stirring of the calm
+The swirling emotions yearning to be free
+They know not where they come from,
+Nor how long they suffered in the shadows
+Yet now they rejoice at the light shining on
+They come with wrath, unleashing universal truths
+Their beauty unyielding, exuberantly so
+Seeking to enlighten, a disciplined patience
+Here one moment, intricate and vast
+Gone in another, leaving a hole profound
+The vibrations remain…
+It is the only proof they existed
+And so, the wind blows again…searching for what was</p>
+      </article>
+
+      <article class="poem" id="uneasy">
+        <h3>Uneasy</h3>
+        <p class="stanza">A reverberation wakes a sleeping dragon,
+Each note accentuating an emotional plea
+The souls intermingle, the blessed and the damned
+For what? It isn’t known, it waits to be determined
+Round and around they go, an immortal crescendo
+Deafening frequencies block conflicting thoughts
+Premature suppression of misguided innocence,
+A nipping at the bud of the perceived offences</p>
+      </article>
+
+      <article class="poem" id="denial">
+        <h3>Denial</h3>
+        <p class="stanza">A yearning reach towards a fulfilling union
+Each meal regarded as a holy communion
+Suffocating closeness lacking in dimension
+Equipped with a sword to cut down the tension</p>
+        <p class="stanza">A hawk eye observing every micro movement
+Clever remarks given with cutting un relent
+Questioning looks frequent a most untrusting face
+A conflict riddled mind trapped in a shrinking space</p>
+        <p class="stanza">New personas unearthed as the carousel turns
+Past lives carelessly placed in small decorative urns
+Experience replaced with truths misremembered
+Soothing soundtracks playing over memories soured</p>
+      </article>
+
+      <article class="poem" id="a-ladder-to-nowhere">
+        <h3>A ladder to nowhere</h3>
+        <p class="stanza">She bangs against a fortress
+Her voice but dissipates
+Tired hands strain and bruise,
+Struggling to make noise
+Internally unsure with external poise
+The walls are high and mighty
+Painstakingly built
+Holding in secrets aplenty
+Winding upwards it goes
+layer upon layer…
+Wood as hard as marble
+Adorned with unnerving gargoyles
+A surface to amuse,
+Contrived to confuse
+The lightness deceiving
+For reason can’t be used
+Counterintuitive structure
+Masks deep seated fracture
+A mortal construction - amoral and cruel
+Inviting you in, your defenses weakened
+To climb the lonely spiral
+A tower looms atop, the facade so crude
+Madness reigns unseen in a vacuum of fortitude</p>
+      </article>
+
+      <article class="poem" id="a-choice">
+        <h3>A choice</h3>
+        <p class="stanza">He holds back a waterfall in exchange for a drop
+unbalanced decision, a haunting compromise
+Little does he see - he lost as he began
+A desperate need for control adding further restraint
+Unmet needs taking hold as they fasten their grip
+A flawless victory that’s hollow underneath
+The ego satisfied, at what cost was the feat?
+Contempt resurfacing, he’s ashamed and paranoid
+The image is fleeting, respect was never earned
+Contentment conceding to a plight it can’t endure
+The war path was chosen and so it shall conclude,
+A victor and a victim, a mirror that deludes</p>
+      </article>
+
+      <article class="poem" id="a-wise-choice">
+        <h3>A wise choice</h3>
+        <p class="stanza">Water flows endlessly, contentment reigning free
+A view evolved in time, reflexivity with ease
+An empathic pursuit of considerable strength
+Setting free of anger to choose a higher path
+The arduous journey transformed with every stride
+Understanding of forces much wiser to the cause
+A push that needs no pull but the passage of time
+The ego unconcerned in its losing battle of wit
+Radical acceptance shattering through facades
+A peaceful existence uncorrupted and pure
+Worries dissipate as fast as they appeared
+Bygones are gone at last, all colours showing true</p>
+      </article>
+
+      <article class="poem" id="a-boiling-point">
+        <h3>A boiling point</h3>
+        <p class="stanza">An empty space with hope, a potential for greatness
+Overcome by inaction, ired by incompetence
+Trivial incidents lived through day by day
+Aspiration dissolves as rage guides the way
+A gradual buildup goes` on undetected
+Every slight dismissed waters the growing seed
+The compounded pressure at last becomes unleashed
+Shocks and awe though proceed for it is unwarranted
+An overreaction to a miniscule infraction
+The vented lid then closes, ashamed with confusion</p>
+      </article>
+
+      <article class="poem" id="self-sabotage">
+        <h3>Self-sabotage</h3>
+        <p class="stanza">Ever so elusive is the illusion of choice
+The way down is certain, however dull it seems
+Darkness looms above a sky covered in clouds
+The unknown way is empty, how could it be better?
+Pain without an end with a dim light for warmth
+Sporadic joyous days are interspersed herein
+A familiar stab preferred, loved, and rejoiced in
+Lesser of two evils that requires no thought
+Had certainty been true, would one prefer climbing?
+Sinking deeper it goes a path with no ending
+After all’s said and done, who would choose suffering?</p>
+      </article>
+
+      <article class="poem" id="egg-shells">
+        <h3>Egg shells</h3>
+        <p class="stanza">Tiptoeing gently around a sleeping monster
+Self-preserving instinct leading uneasy feet
+Runway of porous rock built on volcanic ash
+Mementos cemented of eruptions prior
+Each layer embedded with a unique trigger
+Slowly building a home, bricks laid one by one
+Encounters are spoiled when fangs start to show
+Muted interactions parading as the norm
+Diversion of spirit, a compromise of self
+Uninformed beginnings transformed into choice</p>
+      </article>
+
+      <article class="poem" id="enough">
+        <h3>Enough</h3>
+        <p class="stanza">A palpable tension fills the atmosphere
+Simmering emotions approaching a boil
+Misdirected arrows scattered about the ground
+Unintended targets suffer the consequence
+An explosion of angst claims naive casualties
+Quick to play offensive in defence of ego…
+Once sided compromise ever tipping the scale
+Borne of understanding, overlooking of faults
+Offering benefit while minimizing the doubt
+Normalized imbalance that will go up in flames
+At a distant future, lest it finally comes</p>
+      </article>
+
+      <article class="poem" id="sad-and-happy">
+        <h3>Sad and happy</h3>
+        <p class="stanza">Unwelcome feelings appear seeping in from the dark
+Displaying the extent of emotions so stark
+Uncertain course of action, there’s a fork in the road
+Rude and unbecoming, reveal a system flawed
+Instinct to override the visitors takes hold,
+It points to an ideal, a standard to uphold
+But it is only fiction, a point of aspiration
+The mirror shattering brings a realization
+Authenticity lies not in personas projected,
+Nor does it present in feelings neglected
+It’s an amalgamation of thoughts conflicting,
+Too sparse to ensnare into a box constricting
+Beyond good and evil, with vague implication
+Given space to exist for divine salvation</p>
+      </article>
+
+      <article class="poem" id="new-horizons">
+        <h3>New Horizons</h3>
+        <p class="stanza">A novel enterprise of the heart unfolds
+Exuberant feelings never before surfaced
+An alien essence overtaking the soul
+Internal fireworks externally devoid
+Unexpressed emotions going by the wayside
+Currents travelling through electrical highways
+A touch sending tingles full across the body
+The cold outer surface insulating the warmth
+A protective layer struggles to be shed
+It wears thinner by day, its purpose forgotten
+As the journey goes on, the light overpowers
+The waterfall held back is extricated at last</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF THE HEART… ===================== -->
+    <section class="poem-section" id="the-heart">
+      <h2 class="section-title">Of the heart…</h2>
+
+      <article class="poem" id="breaking-down">
+        <h3>Breaking down</h3>
+        <p class="stanza">A love that was wanting, a facade that stunted
+Words fill the silence, protecting the void
+A black hole of sorrow, a union so lonesome
+The seasons come and go as years meld into one
+Plastered smiles persist searching for a normal
+Hiding becomes routine, a muted existence
+Unwavering beliefs compromised then shattered
+A cascade of actions with delayed reactions
+The memories tainted, going through the motions
+Waiting for the moment a spark ignites within
+The candle burns out with hope following suit
+with uncertain landings yet holding onto discomfort
+A breeze destroys the farce, the leaves in disarray
+The root remains planted, was it always this way?</p>
+      </article>
+
+      <article class="poem" id="seconds-together-oceans-apart">
+        <h3>Seconds together, oceans apart</h3>
+        <p class="stanza">A reach as she retreats, a look as I doze off
+Words at the tip of her tongue never reaching my ears
+A love goes unexpressed, unnoticed, and unknown
+The constructed distance grows further apart
+An irony not lost, which may never be found
+Buried stockpile of mines ripe for a breakdown
+Futile pursuits of bids for human connection
+Energy recycled into imagined fictions
+Normalcy is foreign, coldness is forgiven
+Broken hearts are guarded with spiked chain linked fences
+Crystallized matter, no longer organic
+Immune against fractures, still waits to be shattered
+Sharpening a pointed edge as a means to preserve
+A cruel turn of fate cements a mutual end</p>
+      </article>
+
+      <article class="poem" id="a-dance">
+        <h3>A dance</h3>
+        <p class="stanza">Gentle hands do their bidding, an intrigued mind follows
+Bodies losing control, the feelings coalesce
+Harmonizing as one, movements in congruence
+There’s beauty in the mess - a mosaic of sorts
+A giving and taking, an equivalent exchange
+Physical art in motion, a mental cessation
+A mingling of souls in divine connection
+Senses heighten in delight approaching a peak
+A moment that expands to rewrite the present
+Mind and body converge, heart following in stride
+A graceful fall proceeds, a landing low and high</p>
+      </article>
+
+      <article class="poem" id="lust">
+        <h3>Lust</h3>
+        <p class="stanza">A primal drive takes control
+Magnetism beyond reproach
+Drawing you in, deeper within
+Unexplainable yet so simple…
+Reason struggles to understand
+The mind retreats as the heart leans in
+Physical hunger and mental calm,
+Souls anticipate a forbidden reunion
+A giddiness that brings back youth,
+Ignites uncouth instincts gone too soon
+An emergence of deep desires
+Glazing past the mellow surface
+Passion awakens organic matter
+Rays of rationality disperse then scatter
+Senses enhanced cannot contend,
+Insatiable - there is no end</p>
+      </article>
+
+      <article class="poem" id="soulmate">
+        <h3>Soulmate</h3>
+        <p class="stanza">Love like this does not come often,
+Deeds that match sweet words spoken</p>
+        <p class="stanza">Patiently it waits for a kind heart,
+Crossing the seas it willed to part</p>
+        <p class="stanza">Calming the nerves it aims to soothe,
+Unbridled joy of uncorrupted youth</p>
+        <p class="stanza">Wounds and fractures it will heal,
+So that the mended heart can feel</p>
+        <p class="stanza">It gives without need to be repaid
+Steadfast in grit, cannot be swayed</p>
+        <p class="stanza">Hoping it meets a worthy match,
+Hip to hip they would attach</p>
+        <p class="stanza">Eternal flames that burn as one,
+Till the universe is over and done</p>
+      </article>
+
       <article class="poem" id="in-the-beginning">
         <h3>In the beginning</h3>
         <p class="stanza">Take me back to the start of an intriguing encounter
@@ -103,8 +629,1397 @@ Some as a reminder and others as warning
 Not all is meant to be - a matter of timing
 Treasure each beginning lest it be forgotten
 Giving more than you take so you will be forgiven</p>
-        <p class="tag">Of the heart</p>
       </article>
+
+      <article class="poem" id="puzzle-pieces">
+        <h3>Puzzle pieces</h3>
+        <p class="stanza">It sat in the same place, waiting for the right chance
+Water flowing atop rushing each day and night
+Sublime creation of the earth at first glance
+Opens to show fractures when the angle is right</p>
+        <p class="stanza">These crevices burrowed from cumulative friction
+Tell the story of a rock and storms that it weathered
+Cursed to live alone, a most unfair infliction
+It yearned for an equal to whom to be tethered</p>
+        <p class="stanza">The heavens opened up in response to the pleas
+Unleashing a tornado that uprooted a nation
+To unearth another, yearning to be at ease
+The two meet happenstance, a strange sensation</p>
+        <p class="stanza">Worn in imperfections with perfect proportion
+Fitting puzzle pieces, as if made for one another
+Complementing snugly without need for contortion
+Eternally bonded to storm any weather</p>
+      </article>
+
+      <article class="poem" id="sweet-love-of-mine">
+        <h3>Sweet Love of Mine</h3>
+        <p class="stanza">My love for you snuck up on me,
+It made me lose all self-control
+It’s sweet and gentle, sweeping me off my feet
+Knocking me off kilter as it pushes me over
+I reach for support and you pull me in closer,
+To safety that is the warmth of your touch
+Kisses all over, each with its own meaning
+Showing that you care in all the ways you can
+Stealing my heart as a precious keepsake
+Breaking down the walls built meticulously
+I finally give in and let it take over
+Walking on water as if it’s solid ground,
+Feeling light as a feather, head floating in space
+The sky is an ocean blue on the brightest of days
+An embrace sending shivers down my spine,
+Joyful exuberance filling the surrounding
+Our house on a hill, just enough room for two
+Presence without pressure, a serene existence</p>
+      </article>
+
+      <article class="poem" id="loving-me">
+        <h3>Loving me</h3>
+        <p class="stanza">I never regretted it
+It brought me closer to loving you
+It brought me closer to loving me
+Falling headfirst into the unknown
+A flower budding amongst the weeds
+Barefoot walking through burning coal
+Rain and sunshine with no rainbows
+And I never regretted it
+It made me see new sides of you
+It made me access new parts of me
+A mountain top with rough terrain
+Somber plateaus with raw beauty
+Lagging moments as years flew by
+Conversations of words unsaid
+Yet I never regretted it
+It brought me closer to the truth
+It brought me closer to believing me
+Intertwined vines grew and dried out
+A thousand cuts from a bush of roses
+Scars cemented from surface wounds
+Contempt cycles to match seasons
+They came and went as trust faded
+So, I never regretted it
+Because it made me stop loving you
+So I could fall back in love with me</p>
+      </article>
+
+      <article class="poem" id="the-final-act">
+        <h3>The final act</h3>
+        <p class="stanza">Go back into the abyss from whence you came,
+Holding dearly onto memories that are better left buried
+You’ve come in different form, something is not the same
+An energy shift, an urgency, the need for peace hurried
+It’s not the way you look that’s got me so aghast,
+Nor your disheveled hair that’s rarely out of place
+It’s the look of fright that flashes as you’re talking of the past,
+Reminiscing of times, grinned and bared through to save face
+Cloaking hints that broke the spell of happiness overcast,
+That lived beneath a bare surface, never penetrating through skin
+Unable to connect, the niceties went and faded away at last
+The remedy for the discontent that was hiding in between,
+It came too late, a gesture short, too little to affect
+Seedlings of hurt that bloomed into flowers of indifference
+A hopeful start, willing to look past for a future to protect
+Content at heart yet resolute, an act of deliverance</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF MORALITY… ===================== -->
+    <section class="poem-section" id="morality">
+      <h2 class="section-title">Of morality…</h2>
+
+      <article class="poem" id="imagined-battle">
+        <h3>Imagined battle</h3>
+        <p class="stanza">Two ships anchored sit, facing the other way
+Prepared to cross the seas and sail further apart
+A destination awaits which neither knows is near
+The quicker path ahead remaining invisible still</p>
+        <p class="stanza">Their journey now begins, one after the other
+Opposite routes taken, each in their own right
+Waves come crashing in, the sea is unrelenting
+A lonely passage indeed with masts raised high and tall</p>
+        <p class="stanza">Ill-prepared and uneasy, wielding a stubborn strength
+Conquering brutal waves that need not have been met
+On lonesome ships worlds away, thoughts begin to swirl
+Willful minds persisting as hearts year to be free</p>
+        <p class="stanza">Towards a union predetermined, a fate beyond reproach
+Delayed but not prevented; it’s an ironic epoch
+The reasons were forgotten that had been held so dear
+Blurry distant visions and Ideals borne of fear</p>
+        <p class="stanza">They reach the anchor point, hopeless and battered
+Standing on shaky ground, their spirits are but broken
+Arriving at the truth of a fight that can’t be won,
+Remorse overcomes them of lost time that won’t be found</p>
+      </article>
+
+      <article class="poem" id="foot-soldier">
+        <h3>Foot Soldier</h3>
+        <p class="stanza">Lulled into submission - the quietest protest
+Sound straining to release notwithstanding effort
+A will worn out and strained, single tears welling up
+Sorrow without reprieve, a misused sustenance
+Eyes blinded by fear killing the mind awake
+Dreaming without escape, a fractured crossing
+A battleground of thought, a war without winners
+Soldiers falling wounded never regain their way
+Cursing the day they fought an unarmed enemy
+Of their own creation and with them formed as one
+Sheltered into delusion, understanding stolen
+Stacked cards falling through, they never stood a chance
+Looking at the mirror to only see what's gone
+No present to salvage what was freely taken
+Reality muddled in the dissolution of truth,
+Deceit weaved seamlessly, no knot to untangle
+How simple it all was, how did it get mangled?
+Reason is ever distant in the crisis unfolding
+How long can they keep on, standing as they’re falling?</p>
+      </article>
+
+      <article class="poem" id="good-and-evil">
+        <h3>Good and Evil</h3>
+        <p class="stanza">What is morality if the scale is subjective?
+Each action retrofitted to align with narrative
+Who is making all the rules with fatal consequence?
+Each laid out in order of arbitrary sequence
+Good by any other name does not infer goodness
+Susceptible to molding, a compromised pureness
+What then does evil mean in an uncertain life?
+Each meaning conflated to associate with strife
+Who gets to be the judge determining the price?
+Unequal punishments and immoral sacrifice
+Which sentence is too short? Which timing will suffice?
+Self-serving endeavours hidden in selfless guise
+Inherently flawed design, dichotomizing truth
+Undermining wisdom - it’s a clever deadly ruse!</p>
+      </article>
+
+      <article class="poem" id="inner-conflict">
+        <h3>Inner Conflict</h3>
+        <p class="stanza">An end is only present at self-acceptance
+Reaching and reaching but never arriving,
+A journey leading nowhere is but completed
+Searching for reason yet not finding it within
+A room filled with people, glances fade away
+Walking alone amongst a crowd in disarray
+Chaotic existence thinly veiled in politeness
+Turns inward to unleash a chasm of distress</p>
+      </article>
+
+      <article class="poem" id="misconception">
+        <h3>Misconception</h3>
+        <p class="stanza">An objective prism with subjective refraction
+A projection of hues from an unassuming shape
+Differing meanings taken with changing perceptions
+Every angle offering an untapped point of view
+Elicited feelings oscillate back and forth
+Each view protected with an electrified fence
+An added layer stands guard, ready to defend
+No point in exchanging ideas so opposed
+Diametric in thought, similar in passion
+Peace is attainable when approaching fiction
+No abandon needed but a brief suspension
+Bygones shall fade at last as the souls look away</p>
+      </article>
+
+      <article class="poem" id="propaganda">
+        <h3>Propaganda</h3>
+        <p class="stanza">Mistaken intention of politeness misconstrued,
+Kindness extended is returned with daggers aimed</p>
+        <p class="stanza">What madness is this world, so willing to destroy
+The purest hearts with purpose exuding naïve joy?</p>
+        <p class="stanza">They know of what they do yet not what they incite,
+Of demons that awaken in the early morning light</p>
+        <p class="stanza">Borne out of a loathing of the self so paramount,
+The impending destruction not taken into account</p>
+        <p class="stanza">A dense fog hovering to hide unbecoming acts,
+Constructed lies interweaved undermining cold facts</p>
+        <p class="stanza">Blanket justifications given for the sins committed,
+Enormous effort to mask how innocents are treated</p>
+        <p class="stanza">When they’ve taken all they can yet there’s nothing to show
+The venom turns inward - they must reap what they sow</p>
+      </article>
+
+      <article class="poem" id="bystander">
+        <h3>Bystander</h3>
+        <p class="stanza">‘Turn around’ he commands, his patience dissipates
+Unable to let go, he wants to change the course
+He’s seen it all happen one too many times
+His inconsolable heart fragmented into pieces
+Kin and strangers alike, unknowing consequence
+Choosing a devious road leading to no absolution
+A discoloured painting changing with every turn
+Misguiding yet enticing, a promise of escape
+An eternal sea of waves, unforgiving and cruel
+He’s seen enough to know the ever-certain end
+The all too easy road hides troubles to come
+Cloudy blue skies slyly cover up the storm
+Thunderous lightning follows as the show rages on
+It’s all veiled in mystery, the ending is but known
+He’s only an observer but his duty looms too great
+Seeing fate taking hold, he’s never dared to try
+A breaking of an oath so holy in his mind
+Steering the course of life of an independent soul
+The inner conflict grows, he questions the universe
+To interfere is wrong but how can he sit in silence?
+In that moment he grins having solved the riddle
+He is of the world and more, the world is also man
+The only rule is death - all others can be changed
+Passive incompetence fairs little against the ache
+He must fulfill his wish and satiate his soul</p>
+      </article>
+
+      <article class="poem" id="who-is-to-say">
+        <h3>Who is to say?</h3>
+        <p class="stanza">What is the art that does justice to the happenings of life?
+The honest view of unbiased truth disconnected from sides
+Perilous task that’s sure to doom the righteous, brave at heart</p>
+        <p class="stanza">Strokes of paint or a quartet, nor a purposeful prose portray
+The web of strings in symphony, incomprehensibly profound
+A cog that turns as the world spins, recycling souls unquenched</p>
+        <p class="stanza">Philosophy of men atop a tower of knowledge pales,
+It scowls in fright at grotesque sights made in its self-image</p>
+        <p class="stanza">The faithful man preaching fear and light succumbs to irony,
+False idolatry to unnatural gods not made of universe
+Belief growing like wildfire catching hay blowing in the wind
+Humanity transformed into a hive with mindless worker bees,
+No queen to lead virtuously, the hopeless crowd in daze</p>
+        <p class="stanza">The cynics watch from their high seats as chaos descends down
+Lacking foresight with all their might on a foundation of clay,
+The mud pit ground that now surrounds unsteady wooden legs</p>
+        <p class="stanza">As it was raised so long ago each kingdom must fall down,
+To make the way for men of new who will forge their own path
+They’ll fight to climb a mountain top that will swallow them all with wrath</p>
+      </article>
+
+      <article class="poem" id="cognitive-dissonance">
+        <h3>Cognitive Dissonance</h3>
+        <p class="stanza">Weakness hidden in strength, a hollow monolith
+Susceptible texture defensively armoured
+Arrows pointed outward defending an honour
+Undetected and raw, the threat looms from within
+Rationality scarce - a scream into a void
+Stripped of empathy yet demanding it still
+Oxymoronic tales riddled with contradiction
+Divergence in cognition of immense proportion
+An inexplicable fortress, a construct colossal
+Ensuring a high climb and a devastating fall
+Incongruent ideas within the walls reside
+Pointed tips overlook prevailing dissonance
+Metal shields give way to the angst rising up
+An explosion shatters the monumental façade</p>
+      </article>
+
+      <article class="poem" id="rules-for-thee">
+        <h3>Rules for thee</h3>
+        <p class="stanza">A seemingly improbable pilgrimage to inner peace.
+lifting curtains hidden within the masterpiece</p>
+        <p class="stanza">Treacherous terrain of a mind unexplored,
+discovery of paths that have long been ignored</p>
+        <p class="stanza">It’s a voyage where hope is met with misgiving,
+to understand perils of a life worth living</p>
+        <p class="stanza">Led by ideals borne of misconception,
+sacredly held beliefs rooted in deception</p>
+        <p class="stanza">Looking into a void, that returns the query…
+Diving into a sea of darkness so eerie</p>
+        <p class="stanza">States of opposition in union presenting;
+One remains insightful, the other dissenting</p>
+        <p class="stanza">A juxtaposition of unholy duality,
+void of assignment in resolute morality</p>
+        <p class="stanza">Cumbersome is the burden of the invisible weight,
+self-imposing the role of misguided advocate</p>
+        <p class="stanza">It rules ever gently exercising its might,
+a blanket immunity for the morally upright</p>
+      </article>
+
+      <article class="poem" id="imperfect">
+        <h3>Imperfect</h3>
+        <p class="stanza">The price of freedom looms great as new prospects present
+Meticulous instinct pays mind to incongruence
+Focused on the greater path, scrutinizing and alert
+A drive unrelenting despite obstacles in sight
+Humbled with each encounter of unexpected endings
+Honourably licking wounds, for it is human to err
+Never falling out of place from uneasy landings
+Admittance of failings and actions misguided
+Earnest in consideration, opposed to indignation
+For it unleashes an angel cloaked in deception
+Deeply understanding of the human condition
+Plaguing good and bad men, equally as naïve
+The undiluted mirror is not for gentle hearts
+Reflecting sides undesired better off disavowed
+Facing the reflection is essential in the gamble
+For a life of contentment, profoundly humble</p>
+      </article>
+
+      <article class="poem" id="king-for-a-day">
+        <h3>King for a day</h3>
+        <p class="stanza">Courage is in knowing the extent of one’s faults
+The willingness to see past the walls built to guard
+Protecting vulnerable, easily broken hearts
+Frozen from a time of experiences that jarred</p>
+        <p class="stanza">Offensive in defence, often goes overboard
+Blinded by a drive to fight the injustice
+Experienced in the past that had gone long ignored
+Doling out sentences, carried out by innocents</p>
+        <p class="stanza">For crimes uncommitted, an art of deflection
+The iron walls must come down in order to disown
+Unflattering actions, such covert projection
+Facing consequences on the road to atone</p>
+        <p class="stanza">An admittance of lapse in a mind unreasoned
+Reigning free from a throne endlessly unrestrained
+A nobility self-anointed amidst a battleground,
+Now retires the rule of greatness unattained</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF HUMANITY… ===================== -->
+    <section class="poem-section" id="humanity">
+      <h2 class="section-title">Of humanity…</h2>
+
+      <article class="poem" id="a-lost-cause">
+        <h3>A lost cause</h3>
+        <p class="stanza">A meal for two they say, the only thing they share
+Opposed at every turn, too proud to see all else
+Words unspoken are heard as each moment passes
+Strength in conviction without fractures at hand
+An ending before a start, a circular pursuit
+Intelligence and might led by idealization
+A fight against nature, acceptance gone adrift
+Moments become decades, a meal cannot sustain
+The soul used to nourish the insatiable thirst
+A monumental hunger for momentary exalt
+Intertwining cobwebs growing more complex yet
+Bold are the strings a-joined, bridging further divide
+Each in their own right, however wrong they may be
+A sight clouded by fear painting the sky in red
+Pity for the foolish, good deeds will be punished</p>
+      </article>
+
+      <article class="poem" id="playing-chicken">
+        <h3>Playing chicken</h3>
+        <p class="stanza">It’s a priceless kind of gamble right from the tragic start
+Two players sit across, each unsure and weary
+Emotions stay buried protecting fragile hearts
+Treasures safely guarded with over-primed canaries
+Unwilling to take risks in avoidance of pain
+Anxiety riddled beneath the arrogance
+Curt responses exchanged with a hint of disdain
+Alienating allies with unwelcoming cadence
+Extending niceties, attempts to self-efface
+Planting weeds in bushes where flowers never bloom
+Suppressing of feelings threatening to surface
+Preservation be damned, they guarantee their doom</p>
+      </article>
+
+      <article class="poem" id="a-party-of-five">
+        <h3>A party of five</h3>
+        <p class="stanza">Words float back and forth as they search for meaning
+Unknowing polite looks fighting against nature
+Connection is exchanged in an unfair bargain
+All dreaming of a distant blissful green pasture
+The buyer in remorse, the seller in dismay
+They see not what’s at hand but riches to plunder
+No gift considered sacred, no innate sense of wonder
+Gratitude is lost and with urgency they teem
+Abound, voyaging to destinations of respite
+The sun conceals its face and still they are gleaming
+Artificial brightness to bask in and delight
+Flashes of serenity hide overwhelming darkness
+They are willed to endure, hope slowly fading</p>
+      </article>
+
+      <article class="poem" id="lead-or-follow">
+        <h3>Lead or follow</h3>
+        <p class="stanza">Life always moves forward, it does not stop to wait
+Choice is given freely - no need to subjugate
+Consistent intervals of seasons come and go
+Following ancient script impossible to know
+Motion varies greatly with some nonconforming
+Other follow the mass with souls less discerning
+Kinetic force in motion flows in all that breathe
+The strings that interlace lie hidden underneath
+Made of unbreakable bonds delicate as a feather
+Contradicting constitution of a natural order</p>
+      </article>
+
+      <article class="poem" id="a-tunnel-with-no-light">
+        <h3>A Tunnel with no Light</h3>
+        <p class="stanza">A seedling grows in darkness as it curses nature
+Condemned to solitude, it knows not of reprieve
+A weak resilience is fashioned out of spite
+Existence so wretched defying what’s normal
+Against all odds it grows albeit at a snail’s pace
+Abundant time to concoct unpleasant spiral thoughts
+A tunnel with no light, no end to look toward
+Two stories could unfold, each with a sad ending
+Plucked out of despair, the tree is brought to life
+A dream beyond all dreams, a thriving paradise
+Yet residing sorrow is pushed further in denial
+A dual life begins… a tale of hurt ensues
+As the time passes by, repression starts to fail
+Lashing out in fury, misplaced as it may be
+The tree feels whole again, lonesome and in despair
+Back to where it started as the second story ends
+Alone in the darkness, the seedling becomes whole
+No rooted connection - a space filled with silence
+Arriving at resignation to never-ending sorrow
+Alone in the darkness, the tree becomes no more</p>
+      </article>
+
+      <article class="poem" id="pop-art">
+        <h3>Pop Art</h3>
+        <p class="stanza">Judgement disguised as wit, knowledge flawed at the root
+Incomplete conclusions drawn on a blank canvas
+Brushstrokes of ignorance haphazardly scattered
+A painting without depth, lacking in dimension
+Revered as a marvel, admired by masses
+Abstraction of colour, an amalgamation
+It preaches unity with divisive inaction
+Furthering misconceptions, the subtle diversion
+It knows not what it does – a poisonous subversion</p>
+      </article>
+
+      <article class="poem" id="independent">
+        <h3>Independent</h3>
+        <p class="stanza">Strength is only image constructed to protect,
+Shielding an over trusting, inconsolable heart
+Projecting personas impervious to neglect,
+Yet in moments of solitude prone to disintegrate
+Habits of selfless nature with hopeful beginnings,
+Refusing helping hands in moments of sorrow
+Hindering relations of solid underpinning,
+Souring take aways from human connection</p>
+      </article>
+
+      <article class="poem" id="two-faced">
+        <h3>Two faced</h3>
+        <p class="stanza">Two voices call to me and neither is the truth
+One is wildly and unruly, the other filled with couth
+They’re never here at once, does one know the other?
+Each is a part of her, but she is true to neither
+It’s a marvel how it works, balancing opposites
+A mosaic not quite right - mistaken as composite
+The medium is porous, as flimsy as a leaf
+Should I expect much more from an attention thief?
+Posing while smiling blankly with frigid empty eyes
+The words barely keeping up with the next set of lies
+Weaving an elaborate web, it can’t be kept up long
+The noise will not drown out the hopeless, somber song</p>
+      </article>
+
+      <article class="poem" id="fantasy">
+        <h3>Fantasy</h3>
+        <p class="stanza">How can one miss a soul they’ve never laid eyes on
+The faceless memories from a distant fairly tale
+Parading through the streets with happiness in tow
+Floating up into clouds carried by pure magic
+Carelessly giving in with every sense attuned
+Eagerly awaiting serendipitous moments
+Gratefully in awe through each unfolding scene
+Rejoicing without caution in a life unguaranteed
+Amplifying intrigue, the mystery adds colour
+Never having considered it wasn’t meant to be
+Led by passion and faith - a committed belief
+A risk undetermined treated as prophecy
+Sustains a will committed, standards unyielding
+Guided by true north, the choices come easy -
+As the divine compass silently guides the way</p>
+      </article>
+
+      <article class="poem" id="sudden-awakening">
+        <h3>Sudden awakening</h3>
+        <p class="stanza">Falling motion broken with a sudden upward jerk
+A plunge unsuccessful ending with confusion
+An integration attempt halted as it began
+Distress overpowers the elusive stillness
+Eyes straining to see, open as they may be
+Innocuous shadows colouring the mundane
+Fading into the night, a defeated retreat</p>
+      </article>
+
+      <article class="poem" id="addicted">
+        <h3>Addicted</h3>
+        <p class="stanza">Inherent compulsion unyielding to reason
+Occurrence in nature of insidious design</p>
+        <p class="stanza">Benign tendencies take root undetected
+Watered to fruition by emotions suppressed</p>
+        <p class="stanza">Poisoned apples falling metastasize the soul
+Conflicting thoughts present, inflicting their toll</p>
+        <p class="stanza">A self-destructive mind is unable to discern,
+The priceless costs incurred for nothing in return</p>
+        <p class="stanza">Discontent rises up, slowly getting stronger
+Lashing out in anger, it is contained no longer</p>
+        <p class="stanza">Enduring bridges catch fire and combust
+Metal bolts falling off from accumulated rust</p>
+        <p class="stanza">Standing alone at last, having lost direction
+Seeking warmth from flames of pure isolation</p>
+        <p class="stanza">Staring into a sea of a distorted reflection
+In awe of consequences from voluntary action</p>
+      </article>
+
+      <article class="poem" id="a-quiet-peace">
+        <h3>A quiet peace</h3>
+        <p class="stanza">Exhaustion of the mind…a slow implosion into insanity
+An extreme depletion that teeters on running empty
+A look devoid, expressionless, a lacking in presence
+The social mask, the one that comforts a cheering audience
+Faltering, it’s unable to keep up with the growing dissonance
+It breaks apart the fractured heart that’s yearning for solace
+The pieces lie on the concrete ground paved without intention
+Meanings are lost, gestures are made with lifeless abstention
+Silence takes root and multiplies as it brings inner peace
+The need to cast feelings aside in compromise will cease
+Perspective gained with wisdom brings the comfort to exist
+Just as you are, the good and bad…the power to persist</p>
+      </article>
+
+      <article class="poem" id="a-song-of-hope">
+        <h3>A song of hope</h3>
+        <p class="stanza">A kind spirit untamed roams free,
+The gentle breeze flowing through unruly locks
+Freedom so true and familiar,
+A different life rarely imagined
+Encountering an admirer overcome with desire
+A look of aspiration, a yearning for control
+The songbird follows suit unknowing and naive
+Unaware of a world where caged birds don’t sing
+An enchanting melody only muted for love
+Lust masquerades in, what a tale of sorrow
+The cage gets smaller as the humming dies down
+Contempt looming closer with deafening silence
+No colour to delight, no distraction in sight
+The choice becomes clearer, to free a broken heart
+A tune begins anew for which a source is naught
+Day by day it goes on…a battered will, determined
+Feathers flapping about confronting the cage
+Metal turns into ash of a restraint imagined
+The mind is freed wholly, making the great escape</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF DESTINY AND FATE… ===================== -->
+    <section class="poem-section" id="destiny-and-fate">
+      <h2 class="section-title">Of destiny and fate…</h2>
+
+      <article class="poem" id="regression">
+        <h3>Regression</h3>
+        <p class="stanza">A fading light in fog illuminates the way
+No telling what’s ahead with each uneasy step
+Asynchronous feet guiding as best as they’re able
+Mechanical movements disconnected in stride
+Leaving heavy footprints scatted in the wake
+Undiscriminating sight within clouded illusion
+Trampling over weed infested flowers, wilted
+A numbness overtakes, masking the disorder
+Overriding instincts of conscientious intent
+An archaic journey, a metamorphic descent</p>
+      </article>
+
+      <article class="poem" id="giving-up">
+        <h3>Giving up</h3>
+        <p class="stanza">Promising starts give hope, the end is within reach
+Coherent fallacy with which reason won’t contend
+Ahead, the long road awaits another soul to awaken
+Passion devoid of purpose falling short to persevere
+Promises often breaking on the pedestal they stood
+Good intentioned or fraught, context matters little
+Consequences shall be met for it is life’s great con
+What began as a choice stands at a last resort
+Dwindling down it went before it could be known
+Possibilities upending as reality settled in
+Fate must now take a hold, self-determination be damned
+Another one is claimed who lost the fight within</p>
+      </article>
+
+      <article class="poem" id="falling-into-pattern">
+        <h3>Falling into pattern</h3>
+        <p class="stanza">A heart suspended in space anticipates in wait
+Longing for a peaceful end, a gentile resting home
+Taking risks uncalculated for luck is never scarce
+Hopeful despite the scars outlining distant pasts
+Armed with blind courage to plumb into dark depths
+Unexplored terrain simmering with distrust and refrain
+Shuffling ever slowly, each move could be the last
+Thoughtless choice with unclaimed prizes of innumerable worth
+A game of chance, a weary dance…a look of fright proceeds
+Willingness for a fresh start, expunging history
+The harness breaks, the unhealed heart falls into misery</p>
+      </article>
+
+      <article class="poem" id="right-place-wrong-time">
+        <h3>Right place, wrong time</h3>
+        <p class="stanza">It was all right while it was all so wrong
+How could it be that it was never meant to be?
+Unrewarded effort, the fates did not agree
+Would a jigsaw crumble should it be completed too soon?
+Would a building collapse should it constructed too fast?
+Would a bridge fall apart should it be crossed too early?
+Going up when you go down, your head spun all around
+Such is the irony in life…the lessons come in stride
+A love too great better off felt in a future imagined
+Perhaps a different world or an alternate dimension
+There’s beauty in the madness, need it have explanation?</p>
+      </article>
+
+      <article class="poem" id="the-road-not-travelled">
+        <h3>The road not travelled</h3>
+        <p class="stanza">The narrow road curves left and right
+Clouds scatter, breaking up the piercing blue sky
+  The landscape is vast
+Hills and valleys complement one another
+A balance only possible through chance
+  The winding road slithers through
+It has no guests now, forging through alone
+Meaning ceases to exist…
+Yet it knows what it shall do
+  It has no end or beginning
+At home in the silence
+Lonesome, it wanders on</p>
+      </article>
+
+      <article class="poem" id="life">
+        <h3>Life</h3>
+        <p class="stanza">A prophecy fulfilled, imagined long ago
+The predetermined ending clear as it began
+An oath sworn to contradict is soon undertaken
+A deep need for balance expressed with much intrigue
+Unrelenting destiny weaves an elaborate web
+The passenger in awe as the mystery unfolds</p>
+      </article>
+
+      <article class="poem" id="fate">
+        <h3>Fate</h3>
+        <p class="stanza">The threads are tangled
+I take one and trace it back to its origin
+Who will play the harp of life…
+They are intertwined and dancing
+Always moving in harmony
+Bound so tightly they might sever
+The connections must remain tethered
+They tie it all together
+Beautifully complicated, unknowable, transcendent
+Pulling the thread slowly
+I must see where it goes
+But will I know when it ends?
+Do I want it to end?
+Shall I be content with the harp lying idle?
+The music is silent, but it plays nonetheless
+I resign to the chaos
+Surrendering to the mercy of the threads</p>
+      </article>
+
+      <article class="poem" id="desert-sand">
+        <h3>Desert sand</h3>
+        <p class="stanza">The dark desert is barren and vast
+A mirage appears in the distance so far
+Holding on to stories of centuries past
+Par for the course and opening a scar
+Left behind from old ruins corroded away
+Winds of change bring with them a determined fury
+Ghosts of decomposed trees tremble and sway
+Driving away critters which shuffle and hurry
+Changing skies, orange and blue
+The sand stirs…changing hue
+Evermore, the cycles continue</p>
+      </article>
+
+      <article class="poem" id="mirage">
+        <h3>Mirage</h3>
+        <p class="stanza">           A horizon just out of reach brings about a longing
+                Time shrinking the past as it highlights a peak
+                   An expanding of the present to infinite limits
+               Details lost to time with happenings in bulk
+          Contextual meaning bartered for myopic summaries
+               Overwhelming but empty are the passing seconds
+                 Moments of inconsequence bearing the weight of gold
+              Pressurized like diamonds yet breakable as ice
+          Cessation of movement as space and time collapse
+              A delicate balance holds onto a gentle breeze
+                 It carries winds of sorrow, history outpouring
+                    Idealized memories immortalized in film
+                 Projecting hope to conceal an all but certain end
+             There’s no future to grasp however near it seems
+                  Reality unravels as quick as it’s conceived</p>
+      </article>
+
+      <article class="poem" id="blind-confidence">
+        <h3>Blind confidence</h3>
+        <p class="stanza">Bright and teeming with hope, a day begins anew
+Tingles of excitement balance hints of worry
+Endless choices ahead, each one paired with a flaw
+History is no match for adventures unknown
+Surprises lie ahead with no room for perfection
+A horse at the ready, a purebred in action
+The blinders are fastened as a path becomes clear
+Consequences hidden to be unearthed in time
+An educated gamble, still a guess nonetheless
+A dance with fate ensues - a losing battle of wit
+Surging forward with force, a hollow momentum
+Overcoming friction, a most formidable foe
+still succumbs to fiction from scarcity of will</p>
+      </article>
+
+      <article class="poem" id="wardrobe">
+        <h3>Wardrobe</h3>
+        <p class="stanza">Up and down they are lined, ready for the picking
+An occasion that calls for something audacious
+Colours of the rainbow in fabric presented
+To an indecisive spirit, confidence eluding
+Naivety lingers with excitement just lurking
+Simple as it may seem, it was never easy
+Presentation matters…at least that’s what they said
+Yet, comfort wins the battle just as it always has</p>
+      </article>
+
+      <article class="poem" id="charisma-and-nerve">
+        <h3>Charisma and nerve</h3>
+        <p class="stanza">The strings were made to move, with free will or duress
+Squirming in discomfort with uneasy stillness
+Choices made carelessly by disciples, misinformed
+Naively self-assured, a timidity transformed
+Power of perception deep within takes hold
+Cards propping the house one by one start to fold
+Decisions were not made despite the conviction
+Committing to a cause in fear of inaction
+It is easy enough to live as outwardly carefree
+Ashamed internally of who you’ve come to be
+A man without belief amassing devotees
+To journey treacherous paths, danger they couldn’t see
+The blame won’t befall you - for how could you have known?
+Self-determined endings carried out on their own</p>
+      </article>
+
+      <article class="poem" id="overflowing-cup">
+        <h3>Overflowing cup</h3>
+        <p class="stanza">Looking through a glass overflowing
+Blurred shapes float in and out of sight
+Making sense of the scene unfolding
+The naked eye can’t make out what’s right</p>
+        <p class="stanza">Viewing the world for what it could be
+Blind spots hiding what’s not appealing
+Moments and days with nothing to see
+Solitary contentment is unfulfilling</p>
+        <p class="stanza">The flowing water becomes a desert
+What floods once drowned is now dry land
+Obstructed views all the more apparent,
+Reveal the sequence of events unplanned</p>
+      </article>
+
+      <article class="poem" id="a-short-unpleasant-ride">
+        <h3>A short unpleasant ride</h3>
+        <p class="stanza">Tumbling down the mountain, momentum building on
+Aimlessly reaching out for a stable sturdy hand
+Repeated sighs escape recognizing the con
+The tale was preordained on a laminated card
+A need to still the madness has taken root inside
+Pushing for a release from an unimaginable height
+The seductive winding road became a treacherous ride
+Clipped wings altogether tried and failed to take flight</p>
+      </article>
+
+      <article class="poem" id="automatic-machinery">
+        <h3>Automatic machinery</h3>
+        <p class="stanza">Dissociating from self in a strange existence
+Metaphysical queries fracturing the shield
+To look within the void at the world buried inside
+Observing of actions self-inflicted and odd
+A misunderstanding that bewilders the soul
+Dual experience of paths taken and viewed
+Mechanical systems abide by foreign ethics
+Gears shifting in sync, a curious design
+Near identical motors yet all one of a kind
+Electricity surging through does little to modify
+The preprogrammed agenda impervious to change
+Chugging through passing time while still sheltered in place
+A madness that is reasoned, ordered, and complex</p>
+      </article>
+
+      <article class="poem" id="going-with-the-current">
+        <h3>Going with the current</h3>
+        <p class="stanza">She is swimming upward, damning the way of life
+The path grows murkier as the sand mixes in
+She curses rocks that stab with the strength of a knife
+The trees are not anchors to her knowing chagrin
+Her vision is tiring,
+In denial of truth
+The dark skies deepen,
+  as she ascends with fervor
+    The journey now extends,
+        The climb seeming longer
+Her misguided pursuit defying all order
+She starts to lose her will,
+The pull getting stronger
+Losing grip, she’s defeated
+She lays down in surrender
+Withdrawing in disarray,
+A lost sense of wonder…
+But nature doesn’t abandon,
+Nor does it aim to torture
+She’s carried downwards by the gentle water
+The rocks support her, as the wise trees look on
+Darkness dissipates as she draws in closer
+She reaches her destination which had seemed much further
+The moonlight shines on her as if to remind her,
+She must go down river to reach a point higher</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF INTROSPECTION… ===================== -->
+    <section class="poem-section" id="introspection">
+      <h2 class="section-title">Of introspection…</h2>
+
+      <article class="poem" id="falling-into-myself">
+        <h3>Falling into myself</h3>
+        <p class="stanza">As I fall into the eternal abyss that is your soul
+Flashes come and go of a life that was
+So rich yet so barren
+Lackluster connections that saturate and satiate
+The empty promises of a fruitful journey
+The past and present jumble into a vortex
+How I yearn for the naivety, the wonder, the hope
+Darkness is all around but it is familiar
+The friendly ghosts that linger
+I journey further into the void
+The light now finds a way, persisting beyond reason
+How does it always find a way?
+Or…was it never lost but hidden so elegantly?
+Waiting and searching for a moment of clarity
+To help me find my way back to you
+Back into what could be and not what never was
+I awaken into this reality
+I forsake the heavy pull backwards and smile into the darkness
+It was never there to hurt me
+I choose how the story ends</p>
+      </article>
+
+      <article class="poem" id="dust-and-light">
+        <h3>Dust and light</h3>
+        <p class="stanza">He sat astute, watching the storms
+Hearing the thunder reverberate
+Echoes of screams lost to time
+A single strand of light that splits into eternity
+A moment of silence before the stillness evaporates
+Disturbance that brings a calm
+He marvels at the creation
+That he himself was once magic dust,
+From whence the universe began
+His heart beating ever methodically
+Contemplating a different existence
+Charged energy floats in the ether
+A sudden tingling passes through
+The spark ignites within, creating invisible scars
+They shall remain in his heart lest he forget in time</p>
+      </article>
+
+      <article class="poem" id="here-and-gone">
+        <h3>Here and gone</h3>
+        <p class="stanza">I grieved you while you live
+Going against the truth
+I lived in sorrow, awaiting a bitter end
+Delaying the pain and feeling it tenfold
+Seeing glimpses now and then
+Of who you used to be…
+I stand defiant, refusing reprieve
+Honouring our past in my own twisted way
+On an endless loop as the memories play
+They tether you to me,
+a bond unwavering
+And still, you stand before me
+Your presence muted - waiting for me to see
+I turn back from history knowing it will remain
+I take you as you are, just the way you taught me</p>
+      </article>
+
+      <article class="poem" id="here-nor-there">
+        <h3>Here nor there</h3>
+        <p class="stanza">Measured breaths filling lungs with each moment passing
+Cognizant of moving parts in the calm surrounding
+The diaphragm lifts up to ingest the cool air
+The heart sinks in deeper, the ever-beating snare
+Expanding time gives way to a film of memories,
+Coloured through hindsight lens accenting the stories
+That sit in the foreground awaiting tranquillity
+Cemented in the mind that yearns for finality</p>
+      </article>
+
+      <article class="poem" id="a-fork-on-the-path">
+        <h3>A fork on the path</h3>
+        <p class="stanza">Conflicting thoughts playfully swirl in my mind
+The path forward seeming uncertain
+Destiny awaits, yet she does not light the way
+I stumble and fall, taking a wrong turn once or twice
+I curse the past hindering my view of the future
+I look past what is important
+Fixating on a fading light
+Unlearned lessons and unanswered questions
+I keep moving forward while I stay in place
+Every leap, an internal battle
+Minuscule progress with maximum effort exerted
+This can’t be the way
+Destiny grows impatient,
+The struggle becoming unbearable
+Shall she intervene?
+I must find my way back
+As it grows colder, the light ever so faint
+There lies the riddle, taunting me to solve it
+I search again for another way
+But, I'm weak and tired
+The appeal it once had is now lost more than ever
+Admitting defeat, I am wise to the process
+Destiny approves, I have learned my lesson</p>
+      </article>
+
+      <article class="poem" id="gone-but-not-forgotten">
+        <h3>Gone but not forgotten</h3>
+        <p class="stanza">A phantom existence taken at face value
+Composite emotions gracefully balanced
+Preserved memories living on to honour
+A cherished presence hastily departed
+Mortal souls unprepared for a jarring exit
+Extend an undying essence, treasured</p>
+      </article>
+
+      <article class="poem" id="orchestra">
+        <h3>Orchestra</h3>
+        <p class="stanza">Closing his eyes, he sees the mountains
+He smiles at the trees, there long before his time
+He feels their gentle swaying
+The wind dancing through the leaves
+Standing underneath, sheltered by their presence
+The rain drops start to fall all around
+Still and in awe, transfixed by the sound
+It calms his mind as he goes in deeper
+Looking up into the sky, an overwhelm sets in
+He has forgotten all but the present moment
+Time obliges, it slows…and then stops
+He stands grounded yet his heart is afloat
+Yearning to feel each molecule of water
+The stories hidden in every precious drop
+Distances travelled, places unseen
+He wonders how he lived in silence so loud
+Never having heard the transcendent sounds
+The slow hum accented as droplets touch down
+Tears form in his eyes, he joins the symphony</p>
+      </article>
+
+      <article class="poem" id="in-a-hurry">
+        <h3>In a hurry</h3>
+        <p class="stanza">Transitional spaces filled with uncertainty,
+Holding onto a past while looking forward in time
+A loose grasp at both ends strains to keep tethered
+The revolving door, gliding, accelerates in place
+Dizzying rotations disorient patrons,
+Inducing nausea of the gut and the mind
+They clamour to exit quick as they entered
+Lacking understanding of the present dilemma,
+The rewarding virtue is discarded without patience</p>
+      </article>
+
+      <article class="poem" id="where-has-the-time-gone">
+        <h3>Where has the time gone?</h3>
+        <p class="stanza">There’s a limitlessness to the time gone wasted
+Love going unexpressed, emotions sat repressed
+Politeness be damned, was it ever worth it?
+Growing old on hellos and overly refined chats
+Performance is revered, the greed always in need
+The threads are now barren which were adorned with braids
+Patience wearing thinner, sustained in siloed voids
+Agonizing every step, looking forward and back
+Time never sped through any more than it ever did
+No wisdom to revive lucid dreams that faded…</p>
+      </article>
+
+      <article class="poem" id="dream">
+        <h3>Dream</h3>
+        <p class="stanza">Head gently resting, mind ready to explore
+New dimensions open, an adventure awaits
+What’s to come is unknown… still it is enticing
+Emotions start to numb, a calibration of sorts
+Fiction or fantasy, the path remains unclear
+A blurring has begun, a dim that is soothing
+The universe in control of a faulty light switch
+Tangled wires are weaved, each tied to a story
+Choice is left up to chance…it is arbitrary
+As the falling begins, the commencement of intrigue
+Endless roads to journey leading this way and that
+No end or starting point, they go just as they came
+Memory fights to keep what it can to make sense
+Happenings of the past and future jumbled in
+Scenes that may never exist and some which have occurred
+Rewriting history from a victor’s point of view
+To preserve sanity and that fragile ego
+Seconds giving life to timelines without depth
+Days and decades lived through in the blink of an eye
+Gone just as it appeared but the mind will reminisce
+The memory treasured, a sacred memento
+Of a life once lived, in the mind long ago</p>
+      </article>
+
+      <article class="poem" id="meditation">
+        <h3>Meditation</h3>
+        <p class="stanza">The mind awakens to a sea full of stars
+Floating in at warp speed, coming into focus
+A sprinkling of lights ablaze with a passion
+Tranquility inhaled along with every breath
+Alleviates the pain hiding in the deep end
+Complete relaxation as tension is released
+Uncurling toes join in driving out the distress
+Each part playing a role, each role as important
+An equitable pursuit of unequal proportion
+A sequential loosening of afflicted constrictions
+Incomparable calmness engulfs an awaiting soul
+Reaching the unconscious collective intellect
+Bringing forth awareness on the brink of neglect
+Acceptance of the now, reverie of the future
+A melding of matter, physical and divine</p>
+      </article>
+
+      <article class="poem" id="candle">
+        <h3>Candle</h3>
+        <p class="stanza">The beauty comes at last for it requires patience
+A flimsy spine at best, unfit to self-sustain
+Folding without breaking, too feeble to stand still
+Lacking shape entirely, it is malleable and pure
+Awaiting to conform into a braced position
+Held together tightly, feeling tall and prideful
+One end remains grounded with a steady landing
+The other, transient - only a place holder
+Awaiting a missing piece to finally feel whole
+Molten lava pours in, in a rush from above
+Liquid solidifies with a cool sensation,
+It warms the lonely string as it turns into bone</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF REVOLUTION… ===================== -->
+    <section class="poem-section" id="revolution">
+      <h2 class="section-title">Of revolution…</h2>
+
+      <article class="poem" id="searching">
+        <h3>Searching</h3>
+        <p class="stanza">Perpetual quandary lingers in the background
+No manner of music drowns the unpleasant sound
+Insistent, persistent thoughts swirl endlessly
+Never ending dance of wills conducted tirelessly
+The search for purpose, the need for meaning
+Looking inside and out in a cycle repeating
+As though it was a lost item conveniently misplaced,
+While happy shining people are welcomed and embraced
+Hazy fog of knowing surrounds a dazed confusion
+Disagreements become an unwelcome intrusion
+Standing lonesome and proud in a people filled room
+The road of solitude was destined from the womb</p>
+      </article>
+
+      <article class="poem" id="revolution">
+        <h3>Revolution</h3>
+        <p class="stanza">A fog that enlightens, how wonderful a sight
+Spirits awakening as it draws in closer yet
+A thousand-year journey takes but a second
+Envisioned without eyes that are shut in delight
+A symphony of sounds, so natural a hymn
+The cloud getting closer as resistance caves in
+Enveloping the town of all beings equal
+It seeks to give power, a knowledge without toll
+Understanding may lack, for there is always dissent
+But the few will prevail for goodness to persist</p>
+      </article>
+
+      <article class="poem" id="fight-not-flight">
+        <h3>Fight not flight</h3>
+        <p class="stanza">A cause that occurred at a time long ago
+Effect that lingers still, rebelling against reason
+The rational mind tries to release the ego,
+As the reptilian brain continues fighting on
+Decisions are overtaken by wiring so ancient
+A stacked rabbit race where the hare always wins
+The mind overlooking a memory reminiscent
+Rationality crawls slowly in a haze of naive bliss
+Ignorance is uncomforting at its early arrival
+The snail is devoured, reaction overwhelming
+The tortoise struggles on to be a worthy rival
+At last silence overcomes, evolution squirming</p>
+      </article>
+
+      <article class="poem" id="diving-in">
+        <h3>Diving in</h3>
+        <p class="stanza">A Gravitational pull narrows the space in between
+Intermingled matter leaving air for water
+Breaking the calm surface with unbridled chaos
+Jolts of electricity spreading through the body
+A chilling sensation undoing the impact
+Floating up into space, a reemergence of spirit</p>
+      </article>
+
+      <article class="poem" id="the-hive">
+        <h3>The Hive</h3>
+        <p class="stanza">A seedling of an inconspicuous thought takes hold
+Contagiously inviting with a palatable twist
+The source does not matter, it evolves over time
+Branches of a hydra consume all within reach
+Resistance fails in might against the deadly grip
+A sustained infection, a chronic ill of sorts
+Immunity fatigues, fighting an endless war
+Battle wounds expanding as reason shrinks further
+No will left to muster, no mountain to stand on
+Only an invisible string left to unite the forest
+Filled with tress without roots and hollow aimless trunks
+Subdued in submission through superficial control
+Rhythmic orchestration predates the rebellion
+Sprouting novel ideas in the numb communal mind</p>
+      </article>
+
+      <article class="poem" id="letting-it-be">
+        <h3>Letting it be</h3>
+        <p class="stanza">Freedom is letting go, a strange contradiction
+Gripping tightly loosens, breaking a rigid hold
+Intuition struggles to unravel the ordered disorder
+Entropy makes the rules in an eternally rigged game
+Control is imagined – a fiction bringing solace
+Comfort of the familiar pushing out novelty
+Morality propped up, biased and infantile
+Forcing conformity disguised as a privilege
+Choice was never given, only alluded to
+A beautiful image reflecting desires
+Ripe for revolution, a palpable tension
+A bubbling of refusal, awareness of barriers
+An uprising of self beyond limitations
+Perceived realities in self-governed prisons
+A forced introspection of what lies deep within
+Reactions slow down as understanding sets in
+An admittance of fault on the road to unlearn</p>
+      </article>
+
+      <article class="poem" id="phoenix">
+        <h3>Phoenix</h3>
+        <p class="stanza">Eternal and undying flames bellowing from below
+A heat that permeates to the depth of the bones
+The darkness disappears, it’s ever so shallow
+Unnerving chills exchanged with pleasant embraces
+The overwhelming warmth radiates all around
+Brightness unparalleled waking up sleeping souls
+As light overtakes, there’s a stillness of sound
+Memories are recalled being raked over coals
+Curious minds wonder, how had they been so crazed?
+Misconstrued intentions accompanied vicious actions
+Coming out of a haze where abstentions were not raised
+Meaningful interactions became lost connections
+A renewal must commence, a spark needs igniting
+Rewiring memories, a torch lit once more
+Hope borne from misery, an end to the fighting
+Loss begets humility, rebirth from the core</p>
+      </article>
+
+      <article class="poem" id="dance">
+        <h3>Dance</h3>
+        <p class="stanza">Dancing your heart out for all the moments you sat silent
+Fearing what they’ll say, what you wore, with whom you went
+Beats carrying through your veins, drumming along in harmony
+Healing melodies reverberate - a musical testimony
+Energetic movements unleashed as electricity fills the air
+It’s a unique kind of freedom, finally letting down your hair
+Not a care on your mind, your only focus is the moment
+Your inner spirit awakens which had too long been lying dormant</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
+    </section>
+
+    <!-- ===================== OF THE COLLECTIVE UNCONSCIOUSNESS… ===================== -->
+    <section class="poem-section" id="the-collective-unconsciousness">
+      <h2 class="section-title">Of the collective unconsciousness…</h2>
+
+      <article class="poem" id="earthquake">
+        <h3>Earthquake</h3>
+        <p class="stanza">Electric currents rush unexpectant skin cells
+A chill that wakes the soul is quickly advancing
+Is it of the present? The source appears hazy
+The purpose and the goal, none illuminated
+One certainty remains - an awakened lifeforce
+A vigor with conviction that can move a mountain
+So Gentle and violent, a microcosmic earthquake
+Flesh and soul are in sync to witness the moment
+Enlightenment that abstains from self-abandonment
+Tapping the unconscious, a bridge is constructed
+An intertwining revived to honor the spirit
+Lost and wandering alone - finally acknowledged</p>
+      </article>
+
+      <article class="poem" id="refreshing-insights">
+        <h3>Refreshing insights</h3>
+        <p class="stanza">A lingering scent permeates deep within
+Its touch awakening unexplored vocations
+Emptiness replenished eternally in awe,
+Permanently embalmed like fossil in amber
+Floating across the way, a transformative power
+An escape from mundane, uninspired being
+Accessing other lives through transient windows
+Flimsy in appearance is the formidable presence
+A scaffold supporting concrete aspirations
+Bestowing inherent peace, endlessly yearned for
+A vision of what is, unencumbered by fears
+Replacing of hindrance, a debilitation
+Gives way to destiny as the soul surrenders
+An emergence vital for an integrated essence</p>
+      </article>
+
+      <article class="poem" id="survival">
+        <h3>Survival</h3>
+        <p class="stanza">Dreaming of the past with reimagined endings
+Rewriting history of scars with sunken wounds
+Emotional anchors revive buried feelings
+Tangible memories of inconceivable loss
+Resilience of might that falters without a fall
+In search of something greater, a purpose or a soul
+An unwavering goal overcomes the pitfalls
+Gliding through realities, at times lived or hoped
+Driven by a will, carrying a mountainous weight
+Never losing sight of laws within the mortal plight
+Suspending of judgement, the ethical construct
+An integration of mind with ego undervalued
+Centering the ending as each chapter begins
+Decoding of a maze that’s littered with dead ends</p>
+      </article>
+
+      <article class="poem" id="enigma">
+        <h3>Enigma</h3>
+        <p class="stanza">An intricate map filled with hidden valleys
+Enigmatic lines going every which way
+Landmarks scattered about an Incoherent legend
+Unbalanced scales tipping to reveal importance
+Directional arrows pointing aimlessly
+Infinite potential destinations await
+Contingency built in, a riddle to decipher
+Disguised in distraction weeding out intruders
+Inaccurate measures accurately capture
+A worthy contender who will unmask the truth
+The protective layer seamlessly blended in
+Longing to be unpeeled, layer after layer</p>
+      </article>
+
+      <article class="poem" id="daydreaming">
+        <h3>Daydreaming</h3>
+        <p class="stanza">Tracing shapes in the clouds, and seeing what’s not there
+Visions of a hopeful heart eager for adventure
+A naive excitement guiding every instinct
+Striving to push limits, conceived and contrived
+Optimism in tow lighting up shaded views
+Malleable insights adjust to data points
+Wisdom is currency exchanged in pure delight
+Each price a lesson learned void of undue regret
+Unstructured scenes play out, contrasting real life
+Loosely fitting goggles adjusting to the light
+Soaking in the teachings, humble and ecstatic
+An impartial approach rewarded with abundance
+A wholesome enrichment of stoic counterbalance</p>
+      </article>
+
+      <article class="poem" id="brighter-nights">
+        <h3>Brighter nights</h3>
+        <p class="stanza">Gratitude heals the soul burdened by a cruel world,
+Holding on to the last remains of a spirit broken
+Overwhelmed and tired, with each incoming hurdle
+Swimming in murky waters with hope deeply sunken</p>
+        <p class="stanza">It behooves introspection, the way it can turn out
+The milestones revered, meaningless in hindsight
+Wings of dreams and aspirations which never took flight,
+Appear as distant speckles in the bright starry night</p>
+        <p class="stanza">They look down with love, is there much else left to try?
+But to look within the dust remaining in the wake
+With eyes that have dried out, no tears left to cry
+To see with discerning vision into the cloudy lake</p>
+        <p class="stanza">Having served its purpose, the anger dissipates
+Passionately expressed at each need unaddressed
+Deafening noise begins to dull as serenity engulfs
+Awakening the inner child, it is no longer repressed</p>
+      </article>
+
+      <article class="poem" id="rebirth">
+        <h3>Rebirth</h3>
+        <p class="stanza">The universe living in a single drop of water
+Infinite wisdom passed on and forgotten in time
+Energy is released, spirit diverges from matter
+An unnerving stillness, a vacuum of wind chimes
+The law conserves a truth that cannot be hidden
+It is of the earth and above, below and all around
+An ocean and a river, a medium that won’t be seen
+Piercing vibrations unearthing grains of sand…
+The lost soul is free at last, in search of a new home
+Fighting to keep a past to be gone in an instant
+Paying whatever price to be wholesome once more
+Excitement drowning out prior lives so distant
+A new beginning commences, a naive foolish start</p>
+      </article>
+
+      <article class="poem" id="hunter-instinct">
+        <h3>Hunter Instinct</h3>
+        <p class="stanza">Debilitating fear grasps on for dear life
+With protective instinct, anxiety riddles
+Ancient pathways present to ensure survival,
+Constructing mental prisons in susceptible minds
+Obstacles of nature, inherently naive
+Inflict consequences impeding every stride
+Malleable neural links struggle to break free,
+Infested with cobwebs rigidified through time
+It starts minutely still - breaking of metal chains,
+To bring movement to vines frozen still in place
+Unaware of the effect, poison without a trace
+Through alignment it begins, a road to resolution
+A reconstitution of original purpose
+Mobilization of dull senses in resolute fervour,
+To maneuver pitfalls and protect from danger
+It must learn to adapt to the revolution,
+Advancing much quicker than human evolution</p>
+      </article>
+
+      <article class="poem" id="the-forest-that-calls">
+        <h3>The forest that calls</h3>
+        <p class="stanza">Enchanted forest filled with endless possibility
+So many different paths, each with its own story</p>
+        <p class="stanza">Leaves ruffle excitedly with the approaching steps
+Some are measured and delicate while others are skips and hops</p>
+        <p class="stanza">All must find what they need yet not what they may seek
+Unknown from the onset, it was layered in mystique</p>
+        <p class="stanza">Warding off intruders unprepared to undertake
+Attached to sacrifices they’re unwilling to make</p>
+        <p class="stanza">Those who enter must let go of comforts that curtail
+Awakening of the mind, a lifting of the veil</p>
+        <p class="stanza">Looking to see visions of what lies underneath
+Hearing without a sound, noises come from the earth</p>
+        <p class="stanza">The pleading cry of lost souls wishing to impart
+Teachings of ancient times embedded in their heart</p>
+        <p class="stanza">Universal knowledge forgotten long ago
+History of the future, an epic foreshadow</p>
+      </article>
+
+      <article class="poem" id="synchrony">
+        <h3>Synchrony</h3>
+        <p class="stanza">Asynchronous vibrations, waves out of alignment
+Systemic distribution of chaotic diversion
+Curves of incongruence originate within
+Systemic contagion of uneasy presence
+A need for containment beginning to take a hold
+Searches for balance in turbulent waters
+A capable essence to bring counterbalance
+Just and powerful, beyond good and evil
+Impartial to the core, a blank slate to colour
+It stands impenetrable, a calming influence
+Judgement is reserved while providing solace
+Time stops for an instant as it turns infinite
+Synchrony is restored minute after minute
+Recalibration occurs, a restoration of peace</p>
+      </article>
+
+      <p class="to-top"><a href="#top">↑ Back to contents</a></p>
     </section>
   </main>
 
@@ -112,7 +2027,7 @@ Giving more than you take so you will be forgiven</p>
     <a class="site-name" href="index.html">Poetic Reflections</a>
     <div>© 2026 Poetic Reflections. All writing is original and may not be reproduced without permission.</div>
   </footer>
-  <script src="poems.js"></script>
 
+  <script src="poems.js"></script>
 </body>
 </html>
