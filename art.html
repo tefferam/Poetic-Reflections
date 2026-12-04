@@ -37,17 +37,41 @@
     <!-- GALLERY
          To add a piece: upload the image to the "images" folder, then copy a
          whole <figure>...</figure> block and change the file name and label.
+         The slideshow and the click-to-enlarge viewer pick it up automatically.
          Spaces in file names are written as %20 (e.g. "In the Woods.jpeg"
          becomes images/In%20the%20Woods.jpeg). Capitals must match exactly. -->
-    <section class="section wrap">
+    <!-- The slideshow fills itself from the gallery below (see gallery.js). -->
+    <section class="section wrap slideshow-section">
+      <div id="slideshow" class="slideshow" aria-label="Artwork slideshow"></div>
+    </section>
+
+    <section class="wrap gallery-section">
+      <h2 class="gallery-title">All pieces</h2>
+      <p class="gallery-hint">Click any piece to see it larger.</p>
       <div class="gallery">
+      <figure>
+        <img src="images/Blending.jpg" alt="Blending" loading="lazy">
+        <figcaption>Blending</figcaption>
+      </figure>
       <figure>
         <img src="images/Boundary.jpg" alt="Boundary" loading="lazy">
         <figcaption>Boundary</figcaption>
       </figure>
       <figure>
+        <img src="images/Dimensions.jpg" alt="Dimensions" loading="lazy">
+        <figcaption>Dimensions</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Fire%20and%20Ice.jpg" alt="Fire and Ice" loading="lazy">
+        <figcaption>Fire and Ice</figcaption>
+      </figure>
+      <figure>
         <img src="images/Flash.jpg" alt="Flash" loading="lazy">
         <figcaption>Flash</figcaption>
+      </figure>
+      <figure>
+        <img src="images/From%20the%20ashes.jpg" alt="From the ashes" loading="lazy">
+        <figcaption>From the ashes</figcaption>
       </figure>
       <figure>
         <img src="images/In%20the%20Woods.jpeg" alt="In the Woods" loading="lazy">
@@ -60,6 +84,14 @@
       <figure>
         <img src="images/Lines%20in%20the%20Sand.jpg" alt="Lines in the Sand" loading="lazy">
         <figcaption>Lines in the Sand</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Metal.jpg" alt="Metal" loading="lazy">
+        <figcaption>Metal</figcaption>
+      </figure>
+      <figure>
+        <img src="images/Movement.jpg" alt="Movement" loading="lazy">
+        <figcaption>Movement</figcaption>
       </figure>
       <figure>
         <img src="images/Sea%20creatures.jpg" alt="Sea creatures" loading="lazy">
@@ -86,5 +118,6 @@
     <div>© 2026 Poetic Reflections. All writing is original and may not be reproduced without permission.</div>
   </footer>
 
+  <script src="gallery.js"></script>
 </body>
 </html>

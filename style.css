@@ -318,3 +318,101 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   color: var(--muted);
 }
 .gallery { margin-top: 0; }
+
+/* ---------- Art page: same-size thumbnails ---------- */
+
+.gallery-section { padding-bottom: 5rem; }
+.gallery-title { font-size: 1.8rem; font-weight: 400; text-align: center; margin: 0 0 0.2rem; }
+.gallery-hint { text-align: center; font-style: italic; color: var(--muted); margin: 0 0 2rem; }
+.gallery { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); }
+.gallery img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;          /* crops each thumbnail to a neat square */
+  cursor: zoom-in;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.gallery img:hover, .gallery img:focus-visible { opacity: 0.85; transform: scale(1.02); }
+.gallery img:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* ---------- Art page: rotating slideshow ---------- */
+
+.slideshow-section { padding-top: 3.5rem; padding-bottom: 3rem; }
+.ss-frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  max-height: 70vh;
+  margin: 0 auto;
+  background: var(--paper-deep);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.ss-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;        /* whole piece shown, never cropped */
+  cursor: zoom-in;
+  transition: opacity 0.35s ease;
+}
+.ss-img.fading { opacity: 0; }
+.ss-caption { text-align: center; font-style: italic; font-size: 1.25rem; margin-top: 1rem; min-height: 1.6em; }
+
+.ss-prev, .ss-next, .lb-prev, .lb-next, .lb-close {
+  position: absolute;
+  border: none;
+  background: color-mix(in srgb, var(--paper) 80%, transparent);
+  color: var(--ink);
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s;
+}
+.ss-prev:hover, .ss-next:hover, .lb-prev:hover, .lb-next:hover, .lb-close:hover { background: var(--paper); }
+.ss-prev, .ss-next { top: 50%; transform: translateY(-50%); }
+.ss-prev { left: 0.8rem; }
+.ss-next { right: 0.8rem; }
+
+.ss-dots { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.8rem; }
+.ss-dots button {
+  width: 0.5rem; height: 0.5rem; padding: 0;
+  border-radius: 50%; border: none;
+  background: var(--rule); cursor: pointer;
+}
+.ss-dots button.active { background: var(--accent); }
+
+/* ---------- Art page: full-size viewer ---------- */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgba(20, 17, 15, 0.98);
+  display: grid;
+  place-items: center;
+  padding: 3rem 4rem;
+}
+.lightbox[hidden] { display: none; }
+.lightbox figure { margin: 0; text-align: center; }
+.lightbox img { max-width: 100%; max-height: 82vh; display: block; margin: 0 auto; }
+.lightbox figcaption {
+  color: #e9e3d9;
+  font-style: italic;
+  font-size: 1.15rem;
+  margin-top: 0.8rem;
+  white-space: pre;
+}
+.lb-close { top: 1rem; right: 1rem; }
+.lb-prev, .lb-next { top: 50%; transform: translateY(-50%); }
+.lb-prev { left: 1rem; }
+.lb-next { right: 1rem; }
+
+@media (max-width: 560px) {
+  .lightbox { padding: 3.5rem 0.5rem; }
+  .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+}
