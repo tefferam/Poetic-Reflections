@@ -37,6 +37,37 @@ document.querySelectorAll('.stanza').forEach(function (stanza) {
 
   document.body.classList.add('reader-mode');   // hides the long scroll of poems
 
+  /* Contents: section names in a row at the top; clicking one opens its poem list */
+  var openSection = function () {};
+  var contents = document.querySelector('.contents');
+  if (contents) {
+    var groups = Array.prototype.slice.call(contents.querySelectorAll('.contents-section'));
+    var tabs = document.createElement('div');
+    tabs.className = 'contents-tabs';
+    var tabButtons = groups.map(function (group, i) {
+      group.id = group.id || 'contents-' + i;
+      group.hidden = true;
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = group.querySelector('h2').textContent;
+      b.setAttribute('aria-expanded', 'false');
+      b.setAttribute('aria-controls', group.id);
+      b.onclick = function () { openSection(group.hidden ? i : -1); };
+      tabs.appendChild(b);
+      return b;
+    });
+    contents.insertBefore(tabs, contents.firstChild);
+    contents.classList.add('is-accordion');
+
+    // Open section i (or close all with -1)
+    openSection = function (i) {
+      groups.forEach(function (g, n) {
+        g.hidden = n !== i;
+        tabButtons[n].setAttribute('aria-expanded', n === i ? 'true' : 'false');
+      });
+    };
+  }
+
   var reader = document.createElement('div');
   reader.className = 'poem-reader';
   reader.hidden = true;
@@ -95,6 +126,12 @@ document.querySelectorAll('.stanza').forEach(function (stanza) {
     // return to the spot in the contents for this poem
     var link = document.querySelector('.contents a[href="#' + (poems[current] || {}).id + '"]');
     current = -1;
+    if (link) {
+      // make sure the poem's section is open so its link can be shown
+      var group = link.closest('.contents-section');
+      var all = Array.prototype.slice.call(document.querySelectorAll('.contents-section'));
+      if (group) openSection(all.indexOf(group));
+    }
     if (link) { link.focus({ preventScroll: true }); link.scrollIntoView({ block: 'center' }); }
   }
 
