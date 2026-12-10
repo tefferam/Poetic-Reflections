@@ -4,24 +4,24 @@
    ========================================================== */
 
 :root {
-  --paper: #f6f1e9;
-  --paper-deep: #ede5d8;
-  --ink: #2a2420;
-  --muted: #857a6e;
-  --accent: #8e3f28;
-  --rule: #ddd3c3;
+  --paper: #733635;/*====Garnet */
+  --paper-deep: #682C3B;/*====Crimson vibes */
+  --ink: #D4EDE7;/*====light teal vibes */
+  --muted: #86CBBA;/*====darker teal boy */
+  --accent: #C2C200;/*====mellow yellow */
+  --rule: #683B2C;/*====brownish */
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #1b1917;
-    --paper-deep: #24211e;
-    --ink: #ebe4d9;
-    --muted: #9b9084;
-    --accent: #db8d6a;
-    --rule: #3a3530;
+ --paper: #733635;/*====Garnet */
+  --paper-deep: #682C3B;/*====Crimson vibes */
+  --ink: #D4EDE7;/*====light teal vibes */
+  --muted: #86CBBA;/*====darker teal boy */
+  --accent: #C2C200;/*====mellow yellow */
+  --rule: #683B2C;/*====brownish */
   }
 }
 
