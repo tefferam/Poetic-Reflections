@@ -14,7 +14,7 @@ Source files for poeticreflections.ca: poetry, reflections and art.
 | `poems.js`         | Indents wrapped poem lines on phones (no need to edit)      |
 | `gallery.js`       | Art page slideshow and click-to-enlarge viewer (no need to edit) |
 | `about.html`       | About me page                                               |
-| `favicon.svg`, `apple-touch-icon.png` | The little "P" icon in browser tabs and on phone home screens |
+| `favicon.ico`, `icon-*.png`, `apple-touch-icon.png` | Your tree logo as the icon in browser tabs and on phone home screens |
 | `share-image.png`  | The picture shown when the site's link is shared (messages, social media) |
 
 ## Common edits
