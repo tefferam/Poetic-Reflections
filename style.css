@@ -4,24 +4,24 @@
    ========================================================== */
 
 :root {
-  --paper: #251C40;/*====Garnet */
-  --paper-deep: #2E1C40;/*====Crimson vibes */
-  --ink: #D4EDE7;/*====light teal vibes */
-  --muted: #86CBBA;/*====darker teal boy */
-  --accent: #C2C200;/*====mellow yellow */
-  --rule: #683B2C;/*====brownish */
+  --paper: #57002B;/*====darkest rose */
+  --paper-deep: #8A0045;/*====Crimson vibes */
+  --ink: #c2FFE0;/*====light teal vibes */
+  --muted: #008A8A;/*====darker teal boy */
+  --accent: #FF5A2B;/*====mellow yellow */
+  --rule: #570041;/*====brownish */
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
- --paper: #251C40;/*====Garnet */
-  --paper-deep: #2E1C40;/*====Crimson vibes */
-  --ink: #D4EDE7;/*====light teal vibes */
-  --muted: #86CBBA;/*====darker teal boy */
-  --accent: #C2C200;/*====mellow yellow */
-  --rule: #683B2C;/*====brownish */
+--paper: #57002B;/*====darkest rose */
+  --paper-deep: #8A0045;/*====Crimson vibes */
+  --ink: #c2FFE0;/*====light teal vibes */
+  --muted: #008A8A;/*====darker teal boy */
+  --accent: #FF5A2B;/*====mellow yellow */
+  --rule: #570041;/*====brownish */
   }
 }
 
