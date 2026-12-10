@@ -4,24 +4,24 @@
    ========================================================== */
 
 :root {
-  --paper: #570041;/*====darkest rose */
-  --paper-deep: #571600;/*====Crimson vibes */
-  --ink: #c2FFE0;/*====light teal vibes */
-  --muted: #008A8A;/*====darker teal boy */
-  --accent: #FF5A2B;/*====mellow yellow */
-  --rule: #570041;/*====brownish */
+ --paper: #170F12;      /*==== almost black rose */
+  --paper-deep: #1B0B1A; /*==== berry plum */
+  --ink: #F3E8FF;        /*==== pale lilac */
+  --muted: #8FB8B0;      /*==== pastel muted teal */
+  --accent: #9FEFE5;     /*==== soft aqua */
+  --rule: #341832;       /*==== berry plum border */
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
---paper: #570041;/*====darkest rose */
-  --paper-deep: #571600;/*====Crimson vibes */
-  --ink: #c2FFE0;/*====light teal vibes */
-  --muted: #008A8A;/*====darker teal boy */
-  --accent: #FF5A2B;/*====mellow yellow */
-  --rule: #570041;/*====brownish */
+--paper: #170F12;      /*==== almost black rose */
+  --paper-deep: #1B0B1A; /*==== berry plum */
+  --ink: #F3E8FF;        /*==== pale lilac */
+  --muted: #8FB8B0;      /*==== pastel muted teal */
+  --accent: #9FEFE5;     /*==== soft aqua */
+  --rule: #341832;       /*==== berry plum border */
   }
 }
 
