@@ -13,6 +13,9 @@ Source files for poeticreflections.ca: poetry, reflections and art.
 | `style.css`        | All colors, fonts and layout (one file for every page)      |
 | `poems.js`         | Indents wrapped poem lines on phones (no need to edit)      |
 | `gallery.js`       | Art page slideshow and click-to-enlarge viewer (no need to edit) |
+| `about.html`       | About me page                                               |
+| `favicon.svg`, `apple-touch-icon.png` | The little "P" icon in browser tabs and on phone home screens |
+| `share-image.png`  | The picture shown when the site's link is shared (messages, social media) |
 
 ## Common edits
 
@@ -35,7 +38,7 @@ Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 
 **Change colors or fonts:** edit the variables at the top of `style.css`.
 If a change doesn't show up, your browser may be using a saved copy: in every page's
-`<head>`, bump the number in `style.css?v=3` (e.g. to `?v=3`) so browsers fetch the new file.
+`<head>`, bump the number in `style.css?v=4` (e.g. to `?v=4`) so browsers fetch the new file.
 
 ## Contact form
 

@@ -66,7 +66,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Hero ---------- */
 
-.hero { padding: 7rem 0 5rem; text-align: center; }
+.hero { padding: 7rem 0 3rem; text-align: center; }
 .eyebrow {
   font-family: var(--sans);
   font-size: 0.7rem;
@@ -117,7 +117,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   padding: 1rem 0;
 }
 
-.section { padding-top: 4.5rem; padding-bottom: 4.5rem; }
+.section { padding-top: 3rem; padding-bottom: 4rem; }
 .section-head { text-align: center; margin-bottom: 3.5rem; }
 .section-head h2 { font-size: 2.4rem; font-weight: 400; color: var(--accent); margin: 0 0 0.4rem; }
 .section-head p { font-style: italic; color: var(--muted); margin: 0; font-size: 1.1rem; }
@@ -211,11 +211,11 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   color: var(--ink);
   background: transparent;
   border: none;
-  border-bottom: 1px solid var(--rule);
+  border-bottom: 1px solid color-mix(in srgb, var(--muted) 45%, transparent);
   padding: 0.5rem 0;
   border-radius: 0;
 }
-.contact-form textarea { min-height: 8rem; resize: vertical; border: 1px solid var(--rule); padding: 0.7rem; }
+.contact-form textarea { min-height: 8rem; resize: vertical; border: 1px solid color-mix(in srgb, var(--muted) 45%, transparent); padding: 0.7rem; }
 .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--accent); }
 .contact-form .btn { justify-self: start; margin-top: 0.5rem; }
 .hidden-field { position: absolute; left: -9999px; }   /* spam trap */
@@ -262,7 +262,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .door {
   display: block;
   border: 1px solid var(--rule);
-  padding: 2rem 1.5rem;
+  padding: 2rem 1.25rem;
   color: var(--ink);
   transition: border-color 0.2s, background 0.2s;
 }
@@ -272,8 +272,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .door span {
   font-family: var(--sans);
   font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
+  white-space: nowrap;
   color: var(--accent);
 }
 
@@ -284,14 +285,14 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem 1.4rem;
-  margin: 0 0 3rem;
+  margin: 0 0 1.5rem;
   font-style: italic;
   font-weight: 500;
   font-size: 1.3rem;
 }
 .section-links a { color: var(--muted); }
 .section-links a:hover, .section-links a:focus-visible, .section-links a:active { color: var(--accent); }
-.reflection-section { padding-top: 2rem; }
+.reflection-section { padding-top: 1rem; }
 .reflection {
   border-left: 2px solid var(--rule);
   padding: 0.2rem 0 0.2rem 1.4rem;
