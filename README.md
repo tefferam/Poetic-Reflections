@@ -40,7 +40,7 @@ Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 **Change colors or fonts:** edit the variables at the top of `style.css`. The first
 block is dark mode (the default); the `[data-theme="light"]` block below it is light mode.
 If a change doesn't show up, your browser may be using a saved copy: in every page's
-`<head>`, bump the number in `style.css?v=5` (e.g. to `?v=5`) so browsers fetch the new file.
+`<head>`, bump the number in `style.css?v=6` (e.g. to `?v=6`) so browsers fetch the new file.
 
 ## Contact form
 

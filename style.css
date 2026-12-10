@@ -67,7 +67,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .site-name { font-size: 1.3rem; font-style: italic; color: var(--ink); }
 .site-name:hover { text-decoration: none; }
 
-.site-nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; }
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1.4rem; }
 .site-nav a {
   font-family: var(--sans);
   font-size: 0.68rem;
