@@ -12,6 +12,19 @@
   --rule: #341832;       /*==== berry plum border */
   --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+/* Light mode: the same palette flipped. Visitors switch with the sun/moon
+   button in the header (theme.js); dark stays the default. */
+:root[data-theme="light"] {
+  --paper: #FAF5FA;      /*==== palest rose-lilac */
+  --paper-deep: #F2E4EF; /*==== soft berry blush */
+  --ink: #2B1529;        /*==== deep plum */
+  --muted: #7D4F70;      /*==== deep mauve */
+  --accent: #086A61;     /*==== deep aqua */
+  --rule: #DCC2D8;       /*==== pale plum border */
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -618,4 +631,30 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   font-size: 1.5rem;
   color: var(--accent);
   margin-top: 0.5rem;
+}
+
+/* ---------- Light / dark switch (added by theme.js) ---------- */
+
+.theme-toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  padding: 0;
+  margin-left: 0.2rem;
+  border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent);
+  border-radius: 50%;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  align-self: center;
+  transition: color 0.2s, border-color 0.2s;
+}
+.theme-toggle:hover, .theme-toggle:focus-visible { color: var(--accent); border-color: var(--accent); }
+.theme-toggle svg { width: 0.95rem; height: 0.95rem; }
+body, .site-header, .door, .btn { transition: background-color 0.3s, color 0.3s, border-color 0.3s; }
+/* Phones: tuck the switch into the top-right corner instead of its own row */
+.site-header .wrap { position: relative; }
+@media (max-width: 560px) {
+  .theme-toggle { position: absolute; top: 1.05rem; right: 1rem; margin: 0; }
 }

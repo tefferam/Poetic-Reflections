@@ -14,6 +14,7 @@ Source files for poeticreflections.ca: poetry, reflections and art.
 | `poems.js`         | Indents wrapped poem lines on phones (no need to edit)      |
 | `gallery.js`       | Art page slideshow and click-to-enlarge viewer (no need to edit) |
 | `about.html`       | About me page                                               |
+| `theme.js`         | The sun/moon button for light and dark mode (no need to edit) |
 | `favicon.ico`, `icon-*.png`, `apple-touch-icon.png` | Your tree logo as the icon in browser tabs and on phone home screens |
 | `share-image.png`  | The picture shown when the site's link is shared (messages, social media) |
 
@@ -36,9 +37,10 @@ contents list at the top of the page.
 
 Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 
-**Change colors or fonts:** edit the variables at the top of `style.css`.
+**Change colors or fonts:** edit the variables at the top of `style.css`. The first
+block is dark mode (the default); the `[data-theme="light"]` block below it is light mode.
 If a change doesn't show up, your browser may be using a saved copy: in every page's
-`<head>`, bump the number in `style.css?v=4` (e.g. to `?v=4`) so browsers fetch the new file.
+`<head>`, bump the number in `style.css?v=5` (e.g. to `?v=5`) so browsers fetch the new file.
 
 ## Contact form
 
