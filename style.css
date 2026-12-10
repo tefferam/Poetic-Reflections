@@ -5,7 +5,7 @@
 
 :root {
   --paper: #570041;/*====darkest rose */
-  --paper-deep: #570000;/*====Crimson vibes */
+  --paper-deep: #572B00;/*====Crimson vibes */
   --ink: #c2FFE0;/*====light teal vibes */
   --muted: #008A8A;/*====darker teal boy */
   --accent: #FF5A2B;/*====mellow yellow */
@@ -17,7 +17,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
 --paper: #570041;/*====darkest rose */
-  --paper-deep: #570000;/*====Crimson vibes */
+  --paper-deep: #572B00;/*====Crimson vibes */
   --ink: #c2FFE0;/*====light teal vibes */
   --muted: #008A8A;/*====darker teal boy */
   --accent: #FF5A2B;/*====mellow yellow */
