@@ -34,6 +34,8 @@ contents list at the top of the page.
 Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 
 **Change colors or fonts:** edit the variables at the top of `style.css`.
+If a change doesn't show up, your browser may be using a saved copy: in every page's
+`<head>`, bump the number in `style.css?v=3` (e.g. to `?v=3`) so browsers fetch the new file.
 
 ## Contact form
 
