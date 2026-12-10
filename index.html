@@ -62,16 +62,19 @@
 
     <p class="divider">· · ·</p>
 
-    <!-- CONTACT: see README.md, "Contact form", to switch this on (replace YOUR_FORM_ID). -->
+    <!-- CONTACT: messages are sent to the email in the form's action below (via FormSubmit). See README.md, "Contact form". -->
     <section class="section wrap narrow" id="contact">
       <div class="section-head">
         <h2>Say hello</h2>
         <p>Questions, feedback, or an idea that resonated? Send a note and I will write back...at some point</p>
       </div>
 
-      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <form class="contact-form" action="https://formsubmit.co/tefferamahder@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from Poetic Reflections">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
         <label class="hidden-field" aria-hidden="true">Leave this empty
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off">
         </label>
         <label>Name
           <input type="text" name="name" required>

@@ -37,13 +37,16 @@ Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 
 ## Contact form
 
-A static site can't send email by itself, so the form posts to Formspree (free tier):
+A static site can't send email by itself, so the form posts to FormSubmit (free, no account):
+messages go to the email address in the form's `action` in `index.html`.
 
-1. Sign up at formspree.io and create a new form.
-2. Copy the form's ID (the code at the end of a link like `https://formspree.io/f/abcdwxyz`).
-3. In `index.html`, replace `YOUR_FORM_ID` with that code.
+- The very first message triggers a confirmation email from FormSubmit. Click
+  "Activate form" in it once; after that, every message arrives in your inbox.
+- To change the address, edit `https://formsubmit.co/your@email.com` in `index.html`.
+- To hide the address, use the random string FormSubmit emails you after activation
+  in place of the email (e.g. `https://formsubmit.co/abc123...`).
 
-Messages then arrive in your email. The hidden "Leave this empty" field catches spam bots.
+The hidden "Leave this empty" field catches spam bots.
 
 ## Publishing
 
