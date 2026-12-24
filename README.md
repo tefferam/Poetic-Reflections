@@ -6,14 +6,15 @@ Source files for poeticreflections.ca: poetry, reflections and art.
 
 | File               | What it is                                                  |
 |--------------------|-------------------------------------------------------------|
-| `index.html`       | Home page: intro, links to the three sections, contact form |
+| `index.html`       | Home page: intro and links to the three sections            |
 | `poems.html`       | All poems                                                   |
 | `reflections.html` | All reflections                                             |
 | `art.html`         | The art quote and gallery                                   |
 | `style.css`        | All colors, fonts and layout (one file for every page)      |
 | `poems.js`         | Indents wrapped poem lines on phones (no need to edit)      |
 | `gallery.js`       | Art page slideshow and click-to-enlarge viewer (no need to edit) |
-| `about.html`       | About me page                                               |
+| `about.html`       | About me page, with the contact form at the bottom          |
+| `book.html`        | Get the book page (cover is `images/book-cover.jpg`)        |
 | `theme.js`         | The sun/moon button for light and dark mode (no need to edit) |
 | `favicon.ico`, `icon-*.png`, `apple-touch-icon.png` | Your tree logo as the icon in browser tabs and on phone home screens |
 | `share-image.png`  | The picture shown when the site's link is shared (messages, social media) |
@@ -40,16 +41,22 @@ Tip: keep image file names lowercase with no spaces (e.g. `blue-study.jpg`).
 **Change colors or fonts:** edit the variables at the top of `style.css`. The first
 block is dark mode (the default); the `[data-theme="light"]` block below it is light mode.
 If a change doesn't show up, your browser may be using a saved copy: in every page's
-`<head>`, bump the number in `style.css?v=6` (e.g. to `?v=6`) so browsers fetch the new file.
+`<head>`, bump the number in `style.css?v=7` (e.g. to `?v=7`) so browsers fetch the new file.
+
+## Book link
+
+When the book can be bought, open `book.html`, find the line "Will be available to
+purchase soon", and replace it with a button, e.g.
+`<a class="btn solid" href="PASTE-THE-LINK-HERE">Buy the book</a>`.
 
 ## Contact form
 
 A static site can't send email by itself, so the form posts to FormSubmit (free, no account):
-messages go to the email address in the form's `action` in `index.html`.
+messages go to the email address in the form's `action` in `about.html`.
 
 - The very first message triggers a confirmation email from FormSubmit. Click
   "Activate form" in it once; after that, every message arrives in your inbox.
-- To change the address, edit `https://formsubmit.co/your@email.com` in `index.html`.
+- To change the address, edit `https://formsubmit.co/your@email.com` in `about.html`.
 - To hide the address, use the random string FormSubmit emails you after activation
   in place of the email (e.g. `https://formsubmit.co/abc123...`).
 

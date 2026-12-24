@@ -618,12 +618,13 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   padding: 0.35rem 0.5rem 0 0;
   color: var(--accent);
 }
-.about-buttons { margin: 2rem 0 5rem; }
+.about-buttons { margin: 2rem 0 2.5rem; }
+.contact-section { padding-top: 2.5rem; }
 
 /* Menu on phones: keep all items centred and on one line where possible */
 @media (max-width: 560px) {
-  .site-nav { justify-content: center; gap: 0.3rem 0.95rem; }
-  .site-nav a { font-size: 0.62rem; letter-spacing: 0.08em; }
+  .site-nav { justify-content: center; gap: 0.3rem 0.75rem; }
+  .site-nav a { font-size: 0.6rem; letter-spacing: 0.06em; }
 }
 .about-text .signature {
   text-align: right;
@@ -657,4 +658,49 @@ body, .site-header, .door, .btn { transition: background-color 0.3s, color 0.3s,
 .site-header .wrap { position: relative; }
 @media (max-width: 560px) {
   .theme-toggle { position: absolute; top: 1.05rem; right: 1rem; margin: 0; }
+}
+
+/* ---------- Get the book ---------- */
+
+.get-book { text-align: center; margin: -1.5rem 0 4rem; }
+.book {
+  display: grid;
+  grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+  max-width: 40rem;
+  margin: 1rem auto 5rem;
+}
+.book-cover {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 0.6rem 1.8rem color-mix(in srgb, #000 35%, transparent);
+}
+.book-info h2 { font-size: 2.2rem; font-weight: 400; font-style: italic; color: var(--accent); margin: 0; line-height: 1.1; }
+.book-author {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0.6rem 0 1.2rem;
+}
+.book-info p { font-size: 1.1rem; margin: 0 0 1rem; }
+.book-info .book-soon {
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.3rem;
+  color: var(--accent);
+  border-left: 2px solid var(--accent);
+  padding-left: 0.9rem;
+  margin: 1.5rem 0 1rem;
+}
+.book-info .book-meanwhile { font-style: italic; color: var(--muted); }
+.book-buttons { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 1.4rem; }
+@media (max-width: 620px) {
+  .book { grid-template-columns: 1fr; gap: 2rem; text-align: center; }
+  .book-cover { max-width: 14rem; margin: 0 auto; }
+  .book-info .book-soon { border-left: none; padding-left: 0; }
+  .book-buttons { justify-content: center; }
 }

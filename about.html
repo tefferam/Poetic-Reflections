@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body id="top">
 
@@ -34,7 +34,7 @@
         <a href="reflections.html">Reflections</a>
         <a href="art.html">Art</a>
         <a href="about.html" aria-current="page">About me</a>
-        <a href="index.html#contact">Contact</a>
+        <a href="book.html">Get the book</a>
       </nav>
     </div>
   </header>
@@ -59,6 +59,35 @@
       <a class="btn solid" href="poems.html">Read the poems</a>
       <a class="btn" href="reflections.html">Read the reflections</a>
     </div>
+
+    <p class="divider">· · ·</p>
+
+    <!-- CONTACT: messages are sent to the email in the form's action below (via FormSubmit). See README.md, "Contact form". -->
+    <section class="section contact-section" id="contact">
+      <div class="section-head">
+        <h2>Say hello</h2>
+        <p>Questions, feedback, or an idea that resonated? Send a note and I will write back...at some point</p>
+      </div>
+
+      <form class="contact-form" action="https://formsubmit.co/tefferamahder@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from Poetic Reflections">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <label class="hidden-field" aria-hidden="true">Leave this empty
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off">
+        </label>
+        <label>Name
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Message
+          <textarea name="message" required></textarea>
+        </label>
+        <button class="btn solid" type="submit">Send message</button>
+      </form>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -66,6 +95,6 @@
     <div>© 2026 Poetic Reflections. All writing is original and may not be reproduced without permission.</div>
   </footer>
 
-  <script src="theme.js?v=6"></script>
+  <script src="theme.js?v=7"></script>
 </body>
 </html>
