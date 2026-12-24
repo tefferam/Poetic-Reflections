@@ -704,3 +704,4 @@ body, .site-header, .door, .btn { transition: background-color 0.3s, color 0.3s,
   .book-info .book-soon { border-left: none; padding-left: 0; }
   .book-buttons { justify-content: center; }
 }
+.contact-form .form-sent { font-style: italic; color: var(--accent); margin: 0; }

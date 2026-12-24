@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}</script>
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body id="top">
 
@@ -69,7 +69,7 @@
         <p>Questions, feedback, or an idea that resonated? Send a note and I will write back...at some point</p>
       </div>
 
-      <form class="contact-form" action="https://formsubmit.co/tefferamahder@gmail.com" method="POST">
+      <form class="contact-form" action="https://formsubmit.co/tefferamahder@gmail.com" method="POST" target="_blank">
         <input type="hidden" name="_subject" value="New message from Poetic Reflections">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
@@ -86,7 +86,17 @@
           <textarea name="message" required></textarea>
         </label>
         <button class="btn solid" type="submit">Send message</button>
+        <p class="form-sent" role="status" hidden>Thank you, your message is on its way.</p>
       </form>
+      <script>
+        // The form sends in a new tab; clear it here and say thanks.
+        (function () {
+          var f = document.querySelector('.contact-form');
+          f.addEventListener('submit', function () {
+            setTimeout(function () { f.reset(); f.querySelector('.form-sent').hidden = false; }, 300);
+          });
+        })();
+      </script>
     </section>
   </main>
 
@@ -95,6 +105,6 @@
     <div>© 2026 Poetic Reflections. All writing is original and may not be reproduced without permission.</div>
   </footer>
 
-  <script src="theme.js?v=7"></script>
+  <script src="theme.js?v=8"></script>
 </body>
 </html>
